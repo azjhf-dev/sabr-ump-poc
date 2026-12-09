@@ -3,7 +3,6 @@ import { allClips, deleteClip } from './db.js';
 const state = { topic: null, tech: null, clips: [], queues: {} };
 const QUEUES = {
   'Craig Dennis': { remote: 'https://raw.githubusercontent.com/azjhf-dev/sabr-ump-poc/main/docs/craig-queue.json', local: 'craig-queue.json', order: 'release' },
-  'Football Entangled': { remote: 'https://raw.githubusercontent.com/azjhf-dev/sabr-ump-poc/main/docs/fe-queue.json', local: 'fe-queue.json', order: 'order' },
 };
 
 function todaySG() { return new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Singapore' }); }
