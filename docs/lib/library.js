@@ -1,17 +1,27 @@
 import { allClips, deleteClip } from './db.js';
 
-const state = { topic: null, tech: null, clips: [], queue: [] };
-const QUEUE_TOPIC = 'Craig Dennis';
-const QUEUE_REMOTE = 'https://raw.githubusercontent.com/azjhf-dev/sabr-ump-poc/main/docs/craig-queue.json';
+const state = { topic: null, tech: null, clips: [], queues: {} };
+const QUEUES = {
+  'Craig Dennis': { remote: 'https://raw.githubusercontent.com/azjhf-dev/sabr-ump-poc/main/docs/craig-queue.json', local: 'craig-queue.json', order: 'release' },
+  'Football Entangled': { remote: 'https://raw.githubusercontent.com/azjhf-dev/sabr-ump-poc/main/docs/fe-queue.json', local: 'fe-queue.json', order: 'order' },
+};
 
 function todaySG() { return new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Singapore' }); }
 
-async function loadQueue() {
+async function loadQueue(cfg) {
   let j = null;
-  try { j = await (await fetch(QUEUE_REMOTE, { cache: 'no-store' })).json(); } catch (e) {}
-  if (!j) { try { j = await (await fetch('craig-queue.json')).json(); } catch (e) {} }
+  try { j = await (await fetch(cfg.remote, { cache: 'no-store' })).json(); } catch (e) {}
+  if (!j) { try { j = await (await fetch(cfg.local)).json(); } catch (e) {} }
   const today = todaySG();
-  return ((j && j.items) || []).filter(i => i.release <= today).sort((a, b) => b.release.localeCompare(a.release));
+  const items = ((j && j.items) || []).filter(i => i.release <= today);
+  if (cfg.order === 'order') return items.sort((a, b) => (a.order || 0) - (b.order || 0));
+  return items.sort((a, b) => b.release.localeCompare(a.release));
+}
+
+async function loadQueues() {
+  const out = {};
+  for (const [topic, cfg] of Object.entries(QUEUES)) out[topic] = await loadQueue(cfg);
+  return out;
 }
 
 
@@ -21,7 +31,7 @@ async function boot() {
   const cfg = await (await fetch('topics.json')).json();
   document.title = cfg.siteName + ' - Library';
   state.clips = await allClips();
-  state.queue = await loadQueue();
+  state.queues = await loadQueues();
   renderTopics(cfg);
   renderChips(cfg);
   renderGrid();
@@ -45,7 +55,7 @@ function renderTopics(cfg) {
   for (const t of cfg.topics) {
     const d = document.createElement('div');
     d.className = 'topic' + (state.topic === t ? ' active' : '');
-    d.innerHTML = `<span>${t}</span><span class="count">${(t === QUEUE_TOPIC ? state.queue.length : counts.get(t) || 0)}</span>`;
+    d.innerHTML = `<span>${t}</span><span class="count">${(state.queues[t] ? state.queues[t].length : counts.get(t) || 0)}</span>`;
     d.onclick = () => { state.topic = t; renderTopics(cfg); renderGrid(); };
     el.appendChild(d);
   }
@@ -66,11 +76,11 @@ function renderChips(cfg) {
   }
 }
 
-function renderQueue(grid) {
-  $('#empty').hidden = state.queue.length > 0;
+function renderQueue(grid, queue) {
+  $('#empty').hidden = queue.length > 0;
   const stars = n => '\u2605'.repeat(n) + '\u2606'.repeat(5 - n);
   const groups = new Map();
-  for (const i of state.queue) { if (!groups.has(i.group)) groups.set(i.group, []); groups.get(i.group).push(i); }
+  for (const i of queue) { if (!groups.has(i.group)) groups.set(i.group, []); groups.get(i.group).push(i); }
   for (const [g, items] of groups) {
     const h = document.createElement('h3'); h.textContent = g; h.style.cssText = 'grid-column:1/-1;margin:10px 0 0;color:var(--muted);';
     grid.appendChild(h);
@@ -86,6 +96,12 @@ function renderQueue(grid) {
       meta.querySelector('.src').textContent = i.source + ' \u00b7 added ' + i.release;
       meta.querySelector('.rt').textContent = stars(i.stars);
       meta.querySelector('.why').textContent = i.why + (i.verify ? ' (Presenter unconfirmed.)' : '');
+      if (i.content) {
+        const det = document.createElement('details'); det.className = 'transcript';
+        const sum = document.createElement('summary'); sum.textContent = 'Abridged transcript';
+        const p = document.createElement('p'); p.textContent = i.content;
+        det.append(sum, p); meta.appendChild(det);
+      }
       card.append(box, meta); grid.appendChild(card);
     }
   }
@@ -94,7 +110,7 @@ function renderQueue(grid) {
 function renderGrid() {
   const grid = $('#grid');
   grid.innerHTML = '';
-  if (state.topic === QUEUE_TOPIC) return renderQueue(grid);
+  if (state.queues[state.topic]) return renderQueue(grid, state.queues[state.topic]);
   const clips = state.clips
     .filter(c => state.topic === null || c.topic === state.topic)
     .filter(c => state.tech === null || (c.tags || []).includes(state.tech))
