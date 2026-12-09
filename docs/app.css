@@ -58,6 +58,7 @@ input:focus, select:focus { outline: 2px solid var(--accent); outline-offset: -1
 .main { flex: 1; min-width: 0; padding: 20px; }
 
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 16px; }
+.grid.queue-grid { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .card video { width: 100%; aspect-ratio: 9/16; object-fit: cover; display: block; background: #000; }
 .card .meta { padding: 10px 12px; }
@@ -120,11 +121,12 @@ input:focus, select:focus { outline: 2px solid var(--accent); outline-offset: -1
   .sidebar h3 { display: none; }
   .sidebar .topic { white-space: nowrap; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; }
+  .grid.queue-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
   .main { padding: 14px; }
   .cliprow { grid-template-columns: 1fr; }
 }
 
 /* Abridged transcript (Football Entangled queue cards) */
-details.transcript { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 12px; }
+details.transcript { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 12px; width: 100%; overflow: visible; }
 details.transcript summary { font-size: 13px; font-weight: 500; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); cursor: pointer; }
 details.transcript p { font-size: 15px; line-height: 1.55; color: var(--text); margin: 8px 0 0; max-width: 65ch; text-wrap: pretty; }

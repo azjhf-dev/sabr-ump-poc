@@ -77,6 +77,7 @@ function renderChips(cfg) {
 }
 
 function renderQueue(grid, queue) {
+  grid.classList.add('queue-grid');
   $('#empty').hidden = queue.length > 0;
   const stars = n => '\u2605'.repeat(n) + '\u2606'.repeat(5 - n);
   const groups = new Map();
@@ -109,6 +110,7 @@ function renderQueue(grid, queue) {
 
 function renderGrid() {
   const grid = $('#grid');
+  grid.classList.remove('queue-grid');
   grid.innerHTML = '';
   if (state.queues[state.topic]) return renderQueue(grid, state.queues[state.topic]);
   const clips = state.clips
