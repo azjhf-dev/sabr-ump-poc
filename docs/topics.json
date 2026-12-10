@@ -2,8 +2,21 @@
   "siteName": "Shorts Lab",
   "topics": [
     "Supervised Learning with scikit-learn",
-    "Introduction to Deep Learning with PyTorch",
-    "Craig Dennis"
+    "Introduction to Deep Learning with PyTorch"
+  ],
+  "categories": [
+    {
+      "name": "Creators",
+      "topics": [
+        "Craig Dennis"
+      ]
+    },
+    {
+      "name": "Skills",
+      "topics": [
+        "3070 8GB to 16GB VRAM Mod"
+      ]
+    }
   ],
   "technologies": [
     "Python",

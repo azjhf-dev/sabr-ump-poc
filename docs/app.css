@@ -130,3 +130,7 @@ input:focus, select:focus { outline: 2px solid var(--accent); outline-offset: -1
 details.transcript { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 12px; width: 100%; overflow: visible; }
 details.transcript summary { font-size: 13px; font-weight: 500; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); cursor: pointer; }
 details.transcript p { font-size: 15px; line-height: 1.55; color: var(--text); margin: 8px 0 0; max-width: 65ch; text-wrap: pretty; }
+
+/* Queue intro note (Skills pages) */
+.queue-note { grid-column: 1/-1; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.card .sub.also { color: var(--warn); margin-top: 2px; }
