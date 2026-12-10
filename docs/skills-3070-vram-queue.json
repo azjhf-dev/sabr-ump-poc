@@ -1,4 +1,219 @@
 {
-  "note": "Skill path for the RTX 3070 8GB to 16GB VRAM mod, in practice order: read the board with boardview software (BoardLens), soldering and hot-air rework, BGA reballing, then strap and BIOS changes and testing. Each skill gets multiple vetted videos. The video list is being curated and lands here shortly.",
-  "items": []
+ "note": "RTX 3070 8GB to 16GB VRAM mod as a practice ramp: read the board, solder, reball, swap, flash, test. Hard facts: non-LHR 3070 only; 2GB GDDR6 chips are Samsung K4ZAF325BM-HC14 or -HC16; strap resistors go from 00000 to 00110; boardview reading uses BoardLens with the GPU Doctor MSI 3070 boardview (V390_60). Written guide: github.com/Nicoolodion/RTX-3070-16GB-GUIDE. Work the skills in order; every video is vetted and rated.",
+ "items": [
+  {
+   "order": 1,
+   "vid": "sg5vJpCCl68",
+   "title": "Inside Laptops: Exploring Schematics and Boardview",
+   "source": "3not1repair",
+   "level": "Beginner",
+   "stars": 4,
+   "why": "How schematics and boardview files map to the physical board; the mental model before touching anything.",
+   "group": "Skill 1: Read the board (free; practice: open a 3070 boardview, find the VRAM and rails)",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 2,
+   "vid": "IwXe3qVn2tc",
+   "title": "How to use Boardview as Component Finder",
+   "source": "Multi Solution",
+   "level": "Beginner",
+   "stars": 4,
+   "why": "Open a boardview, search a component, jump to its pads; the exact motion used to locate VRAM and rails.",
+   "group": "Skill 1: Read the board (free; practice: open a 3070 boardview, find the VRAM and rails)",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 3,
+   "vid": "HIClRJyadNA",
+   "title": "ASUS Motherboard Repair Without Schematic via Boardview",
+   "source": "Laptop Chiplevel Expert",
+   "level": "Intermediate",
+   "stars": 3,
+   "why": "Boardview-only diagnosis when no schematic exists, same situation as most GPU PCBs.",
+   "group": "Skill 1: Read the board (free; practice: open a 3070 boardview, find the VRAM and rails)",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 4,
+   "vid": "vva2t21sOAs",
+   "title": "EEVblog #167: Atten 858D Hot Air Station Review",
+   "source": "EEVblog",
+   "level": "Gear pick",
+   "stars": 4,
+   "why": "What the cheap 858D-style station does and its limits; the budget hot-air buy for this mod.",
+   "group": "Skill 2: SMD soldering + hot air (~S$90-170 of gear)",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 5,
+   "vid": "9D0oTGeheBA",
+   "title": "Hot Air Rework",
+   "source": "SparkFun",
+   "level": "Beginner",
+   "stars": 5,
+   "why": "Classic hot-air technique: airflow, temperature, nozzle distance, nudging parts off and on.",
+   "group": "Skill 2: SMD soldering + hot air (~S$90-170 of gear)",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 6,
+   "vid": "0XENpPtisnM",
+   "title": "Surface Mount Hot Air Soldering",
+   "source": "John P",
+   "level": "Core practice",
+   "stars": 4,
+   "why": "Steady-hand SMD removal and placement reps to do before a BGA memory chip.",
+   "group": "Skill 2: SMD soldering + hot air (~S$90-170 of gear)",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 7,
+   "vid": "EM1UL4GHviU",
+   "title": "Upgrading RTX 3070 8GB to 16GB, Part 1",
+   "source": "GPU Solutions",
+   "level": "The mod",
+   "stars": 5,
+   "why": "The actual swap part 1: chip removal, site prep, fitting 2GB Samsung modules.",
+   "also": "GPU Solutions",
+   "group": "Skill 3: BGA rework + the VRAM swap (+~S$190-295)",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 8,
+   "vid": "3S9AqcU8sew",
+   "title": "Upgrading RTX 3070 8GB to 16GB, Part 2",
+   "source": "GPU Solutions",
+   "level": "The mod",
+   "stars": 5,
+   "why": "Part 2: straps 00000 to 00110, firmware, first boot and memory test.",
+   "also": "GPU Solutions",
+   "group": "Skill 3: BGA rework + the VRAM swap (+~S$190-295)",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 9,
+   "vid": "KNFIS1wxi6Y",
+   "title": "RTX 3070 16GB VRAM Upgrade: Testing 20Gbps vs 16Gbps (ASUS TUF)",
+   "source": "GPU Solutions",
+   "level": "Latest walkthrough",
+   "stars": 5,
+   "why": "Newest 3070 16GB conversion; answers HC14 vs HC16 chip choice with speed testing.",
+   "also": "GPU Solutions",
+   "group": "Skill 3: BGA rework + the VRAM swap (+~S$190-295)",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 10,
+   "vid": "RSAIx35f6Ps",
+   "title": "Dead Asus RTX 3070 Noctua, Now a 16GB Beast",
+   "source": "GPU Solutions",
+   "level": "Latest walkthrough",
+   "stars": 5,
+   "why": "Full 3070 16GB conversion on a dead card; current version of the procedure.",
+   "also": "GPU Solutions",
+   "group": "Skill 3: BGA rework + the VRAM swap (+~S$190-295)",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 11,
+   "vid": "wh5EeJKUYjk",
+   "title": "RTX 3070 16GB WORK",
+   "source": "VIK-on",
+   "level": "Reference (Russian)",
+   "stars": 4,
+   "why": "The original 3070 16GB proof; Russian audio, watch for the strap/resistor steps.",
+   "group": "Skill 3: BGA rework + the VRAM swap (+~S$190-295)",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 12,
+   "vid": "wvx8Q1RdZkI",
+   "title": "Nvidia Tried to Stop This 2X VRAM GPU Mod",
+   "source": "Vex",
+   "level": "Overview",
+   "stars": 3,
+   "why": "Context on why the mod works and why Nvidia blocks it; entertainment, not a procedure.",
+   "group": "Skill 3: BGA rework + the VRAM swap (+~S$190-295)",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 13,
+   "vid": "oJFODPV7aY8",
+   "title": "Perfectly Reball Small BGA Chips",
+   "source": "nanofix",
+   "level": "Core practice",
+   "stars": 5,
+   "why": "Stencil, paste and reflow for small BGA parts; the reball skill the VRAM swap needs.",
+   "group": "Skill 3: BGA rework + the VRAM swap (+~S$190-295)",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 14,
+   "vid": "lXF50iK_zyQ",
+   "title": "Save Your vBIOS with GPU-Z",
+   "source": "MrFoxRox",
+   "level": "Core",
+   "stars": 4,
+   "why": "Back up the stock vBIOS before any flash; the unbricking safety net.",
+   "group": "Skill 4: Straps + firmware (free; strap procedure is inside the Skill 3 videos)",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 15,
+   "vid": "k8maQUEbalQ",
+   "title": "How to Flash an Nvidia vBIOS",
+   "source": "Envying Tech",
+   "level": "Core",
+   "stars": 4,
+   "why": "NVFlash basics: backup, flash, verify, recover from a bad flash.",
+   "group": "Skill 4: Straps + firmware (free; strap procedure is inside the Skill 3 videos)",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 16,
+   "vid": "fzAAHgm8osk",
+   "title": "NVFlash on a 1080 Ti",
+   "source": "oath",
+   "level": "Reference",
+   "stars": 3,
+   "why": "Older-card NVFlash walkthrough; flags and commands are the same on Ampere.",
+   "group": "Skill 4: Straps + firmware (free; strap procedure is inside the Skill 3 videos)",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 17,
+   "vid": "vP9ja6OYLAY",
+   "title": "Diagnosing Memory Corruption with MATS",
+   "source": "Tech Cemetery",
+   "level": "Core",
+   "stars": 4,
+   "why": "Running MATS to find which memory channel or chip is bad after the swap.",
+   "group": "Skill 5: Test + stabilise (free)",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 18,
+   "vid": "gon1OA74_ZA",
+   "title": "How to Test NVIDIA GPU Memory: MODS",
+   "source": "GPU Solutions",
+   "level": "Core",
+   "stars": 5,
+   "why": "MODS error codes readout on modern cards; confirms the 16GB is fully mapped and stable.",
+   "also": "GPU Solutions",
+   "group": "Skill 5: Test + stabilise (free)",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 19,
+   "vid": "EwXDcKiLSdg",
+   "title": "Fully Disabling Nvidia Power Saving Mode",
+   "source": "Nicholas Steel",
+   "level": "Optional",
+   "stars": 3,
+   "why": "Stops downclocking weirdness during memory testing; stabilisation, not part of the mod.",
+   "group": "Skill 5: Test + stabilise (free)",
+   "release": "2026-12-10"
+  }
+ ]
 }

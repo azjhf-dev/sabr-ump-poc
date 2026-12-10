@@ -1,0 +1,1030 @@
+{
+ "note": "Dubai-based GPU repair and upgrade bench, and the clearest on-camera walkthroughs of the RTX 3070 8GB to 16GB VRAM mod anywhere: two full conversion series plus chip-speed testing. Strong on memory diagnosis (MATS/MODS), reballing craft and honest tool reviews. All 102 long-form videos, grouped and rated; duplicates with the 3070 skill path are marked.",
+ "items": [
+  {
+   "order": 1,
+   "vid": "KNFIS1wxi6Y",
+   "title": "RTX 3070 16GB VRAM Upgrade | Testing 20Gbps vs 16Gbps Memory (ASUS TUF)",
+   "source": "GPU Solutions",
+   "group": "The VRAM mods: 3070 to 16GB and beyond",
+   "stars": 5,
+   "why": "Newest 3070 16GB conversion; settles which memory chips to buy.",
+   "release": "2026-12-10",
+   "also": "3070 VRAM Mod skill"
+  },
+  {
+   "order": 2,
+   "vid": "RSAIx35f6Ps",
+   "title": "Dead Asus RTX 3070 Noctua - Now a 16GB Beast",
+   "source": "GPU Solutions",
+   "group": "The VRAM mods: 3070 to 16GB and beyond",
+   "stars": 5,
+   "why": "Full 3070 16GB conversion on a dead card, start to finish.",
+   "release": "2026-12-10",
+   "also": "3070 VRAM Mod skill"
+  },
+  {
+   "order": 3,
+   "vid": "EM1UL4GHviU",
+   "title": "Upgrading RTX 3070 Memory from 8GB to 16GB - Part 1",
+   "source": "GPU Solutions",
+   "group": "The VRAM mods: 3070 to 16GB and beyond",
+   "stars": 5,
+   "why": "Original 3070 16GB series, part 1: removal, site prep, 2GB modules on.",
+   "release": "2026-12-10",
+   "also": "3070 VRAM Mod skill"
+  },
+  {
+   "order": 4,
+   "vid": "3S9AqcU8sew",
+   "title": "RTX 3070 Memory Upgrade to 16GB - Part 2",
+   "source": "GPU Solutions",
+   "group": "The VRAM mods: 3070 to 16GB and beyond",
+   "stars": 5,
+   "why": "Straps 00000 to 00110, firmware, first boot, memory test.",
+   "release": "2026-12-10",
+   "also": "3070 VRAM Mod skill"
+  },
+  {
+   "order": 5,
+   "vid": "nJ97nUr1G-g",
+   "title": "Can Any GPU Get a VRAM Upgrade? | RTX 2080 Ti 11GB to 22GB Explained",
+   "source": "GPU Solutions",
+   "group": "The VRAM mods: 3070 to 16GB and beyond",
+   "stars": 4,
+   "why": "Which cards accept bigger memory and why; the rules behind every VRAM mod.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 6,
+   "vid": "-dWSWDOj6Ag",
+   "title": "Asus RTX 2080 Ti 11GB to 22GB VRAM Upgrade | Memory Replacement Guide",
+   "source": "GPU Solutions",
+   "group": "The VRAM mods: 3070 to 16GB and beyond",
+   "stars": 4,
+   "why": "The 22GB Turing mod end to end; same strap logic as the 3070.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 7,
+   "vid": "kBHXi1ptXC8",
+   "title": "RTX 3080 LHR to Non-LHR Conversion - GPU Core Swap + BIOS Flash",
+   "source": "GPU Solutions",
+   "group": "The VRAM mods: 3070 to 16GB and beyond",
+   "stars": 4,
+   "why": "Core swap plus BIOS flash; adjacent firmware skills to the VRAM mod.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 8,
+   "vid": "Or83oiWeyJU",
+   "title": "Fixing RTX 3060 Ti - Hynix X005 Memory Upgrade",
+   "source": "GPU Solutions",
+   "group": "The VRAM mods: 3070 to 16GB and beyond",
+   "stars": 3,
+   "why": "Swapping problem Hynix modules for stability; a like-for-like swap, not capacity.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 9,
+   "vid": "WuXWzrbb_Lo",
+   "title": "MSI Gaming X RTX 3070 Not Detected Repair - Faulty Logic Gate Fix",
+   "source": "GPU Solutions",
+   "group": "RTX 3070 repairs",
+   "stars": 4,
+   "why": "A dead 3070 traced to one bad logic gate; sharp diagnostic reasoning.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 10,
+   "vid": "zZtwPFxqGtE",
+   "title": "MSI Suprim X RTX 3070 Memory Error Repair",
+   "source": "GPU Solutions",
+   "group": "RTX 3070 repairs",
+   "stars": 4,
+   "why": "Memory errors on a 3070 isolated and fixed; good MATS workflow.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 11,
+   "vid": "jgpkO7kwknA",
+   "title": "Asus TUF RTX 3070 - Faulty Memory Replacement and Artifacts Fix",
+   "source": "GPU Solutions",
+   "group": "RTX 3070 repairs",
+   "stars": 4,
+   "why": "Full memory replacement on the TUF board the mod targets.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 12,
+   "vid": "xakFudAAbYs",
+   "title": "Palit Jetstream RTX 3070 Error Code 43 and Artifacts Fix",
+   "source": "GPU Solutions",
+   "group": "RTX 3070 repairs",
+   "stars": 4,
+   "why": "Code 43 plus artifacts run down to the cause.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 13,
+   "vid": "Pk-wZVLC1Cg",
+   "title": "I Fixed Your RTX 3070 Error Code 43",
+   "source": "GPU Solutions",
+   "group": "RTX 3070 repairs",
+   "stars": 4,
+   "why": "A subscriber card with code 43, fixed on camera.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 14,
+   "vid": "1APveZc80dw",
+   "title": "MSI Ventus RTX 3070 Not Detected But Fans Spinning - Solved",
+   "source": "GPU Solutions",
+   "group": "RTX 3070 repairs",
+   "stars": 3,
+   "why": "Fans spin, card invisible; the rail-by-rail hunt.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 15,
+   "vid": "M7k_lhT4b_s",
+   "title": "MSI Ventus RTX 3070 GPU Boots But No Display - Easy Fix",
+   "source": "GPU Solutions",
+   "group": "RTX 3070 repairs",
+   "stars": 3,
+   "why": "Quick no-display fix on a Ventus 3070.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 16,
+   "vid": "fkH81AGLWIM",
+   "title": "MSI Ventus RTX 3070 3x OC Not Detected | Missing 5V and Faulty Controller",
+   "source": "GPU Solutions",
+   "group": "RTX 3070 repairs",
+   "stars": 3,
+   "why": "Missing 5V rail and a dead controller on a 3070.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 17,
+   "vid": "UNBj-ad5Wzg",
+   "title": "RTX 3070 Not Detected - A Quick Fix Tip for Repair Technicians",
+   "source": "GPU Solutions",
+   "group": "RTX 3070 repairs",
+   "stars": 3,
+   "why": "One common not-detected cause worth checking first.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 18,
+   "vid": "-u2s4N5VKIo",
+   "title": "Dead RTX 3070 Brought Back to Life",
+   "source": "GPU Solutions",
+   "group": "RTX 3070 repairs",
+   "stars": 3,
+   "why": "Full revival of a dead 3070.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 19,
+   "vid": "hnvspQZpXp0",
+   "title": "How I Fixed My RTX 3070 Ti Black Screen Issue",
+   "source": "GPU Solutions",
+   "group": "RTX 3070 repairs",
+   "stars": 3,
+   "why": "Black screen on a 3070 Ti, diagnosed and fixed.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 20,
+   "vid": "kohjzBRSaJE",
+   "title": "How to Fix Gigabyte RTX 3070 Ti Display Issues (and Why They Exist)",
+   "source": "GPU Solutions",
+   "group": "RTX 3070 repairs",
+   "stars": 3,
+   "why": "A design-level cause behind Gigabyte 3070 Ti display faults.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 21,
+   "vid": "wr7q_eLoS7U",
+   "title": "I Tried Repairing an MSI RTX 3070 Ti GPU",
+   "source": "GPU Solutions",
+   "group": "RTX 3070 repairs",
+   "stars": 3,
+   "why": "Long-form attempt on a 3070 Ti; watch for the process, not just the result.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 22,
+   "vid": "mklk8agg6oE",
+   "title": "Fixing Palit RTX 3070 105C Overheating",
+   "source": "GPU Solutions",
+   "group": "RTX 3070 repairs",
+   "stars": 3,
+   "why": "A 3070 running at 105C brought back to sane temps.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 23,
+   "vid": "4JjXi7HTCyw",
+   "title": "The Palit RTX 3070 Drama: Finally Resolved",
+   "source": "GPU Solutions",
+   "group": "RTX 3070 repairs",
+   "stars": 3,
+   "why": "Saga card finally fixed; persistence case study.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 24,
+   "vid": "3Ehk1g8bLO8",
+   "title": "Swapping the GPU Core in My RTX 3070 - Is It Worth It?",
+   "source": "GPU Solutions",
+   "group": "RTX 3070 repairs",
+   "stars": 3,
+   "why": "Core swap economics and difficulty on a 3070.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 25,
+   "vid": "-c81GNTsPRQ",
+   "title": "Do You Have a Pile of GPUs for Repair? RTX 3070 and RTX 2060 Super",
+   "source": "GPU Solutions",
+   "group": "RTX 3070 repairs",
+   "stars": 2,
+   "why": "Two subscriber cards, quick fixes.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 26,
+   "vid": "Cp8zfKTugh4",
+   "title": "Does a 3070 Ti Come With a 3080 GA102 Core?",
+   "source": "GPU Solutions",
+   "group": "RTX 3070 repairs",
+   "stars": 2,
+   "why": "Curiosity piece on which die some 3070 Tis carry.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 27,
+   "vid": "jh5V2onzAV4",
+   "title": "How to Test Nvidia GPU Memory Errors | MATS, MODS and GDDR6/GDDR6X Guide",
+   "source": "GPU Solutions",
+   "group": "Memory diagnosis and repair (MATS/MODS)",
+   "stars": 5,
+   "why": "The reference MATS/MODS workflow; watch before and after any memory work.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 28,
+   "vid": "gon1OA74_ZA",
+   "title": "How to Test NVIDIA GPU Memory | MODS on RTX 5070, 5080 and 5090",
+   "source": "GPU Solutions",
+   "group": "Memory diagnosis and repair (MATS/MODS)",
+   "stars": 5,
+   "why": "MODS testing on current cards; how error codes map to chips.",
+   "release": "2026-12-10",
+   "also": "3070 VRAM Mod skill"
+  },
+  {
+   "order": 29,
+   "vid": "fqN8tPJVeHA",
+   "title": "GDDR6 vs GDDR6X - Why One Error Stops the Show",
+   "source": "GPU Solutions",
+   "group": "Memory diagnosis and repair (MATS/MODS)",
+   "stars": 4,
+   "why": "How the two memory types fail differently; theory that pays off in diagnosis.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 30,
+   "vid": "Aiy9D-OwcJU",
+   "title": "How I Brought This MSI RTX 4090 Back to Life - GDDR6X Memory Fix",
+   "source": "GPU Solutions",
+   "group": "Memory diagnosis and repair (MATS/MODS)",
+   "stars": 4,
+   "why": "GDDR6X replacement on a 4090.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 31,
+   "vid": "ClxFcg67La8",
+   "title": "RTX 3080 No Display Fix | MODS Found E0 Fault - Paste Under Memory",
+   "source": "GPU Solutions",
+   "group": "Memory diagnosis and repair (MATS/MODS)",
+   "stars": 4,
+   "why": "MODS points at E0; a thermal-paste-under-memory lesson.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 32,
+   "vid": "0Aau4UZK5fk",
+   "title": "RTX 3060 Ti No Detection Fix | Burnt Gate, Hynix Memory and Full VRAM Swap",
+   "source": "GPU Solutions",
+   "group": "Memory diagnosis and repair (MATS/MODS)",
+   "stars": 4,
+   "why": "Full VRAM swap with extra faults layered in.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 33,
+   "vid": "tVtkJ0vbVuY",
+   "title": "RTX 3090 Repair: Faulty Memory, No Display, GPU Core Reflow",
+   "source": "GPU Solutions",
+   "group": "Memory diagnosis and repair (MATS/MODS)",
+   "stars": 4,
+   "why": "Memory fix plus a core reflow on a 3090.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 34,
+   "vid": "oj_Rgapw_AE",
+   "title": "How to Fix AMD GPU Memory Errors | XFX RX 6900 XT Repair Guide",
+   "source": "GPU Solutions",
+   "group": "Memory diagnosis and repair (MATS/MODS)",
+   "stars": 3,
+   "why": "The AMD side of memory diagnosis.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 35,
+   "vid": "LBvRpAGLjFw",
+   "title": "RX 7900 XTX: The Memory Error Fix",
+   "source": "GPU Solutions",
+   "group": "Memory diagnosis and repair (MATS/MODS)",
+   "stars": 3,
+   "why": "Memory errors on AMD's flagship.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 36,
+   "vid": "iJaeU5uI2s8",
+   "title": "Palit GameRock RTX 4070 Ti - Memory Errors Resolved",
+   "source": "GPU Solutions",
+   "group": "Memory diagnosis and repair (MATS/MODS)",
+   "stars": 3,
+   "why": "4070 Ti memory errors to resolution.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 37,
+   "vid": "u_vhSOFCvnk",
+   "title": "Gigabyte Eagle RTX 3090 - PC Does Not Boot, Memory Errors Fixed",
+   "source": "GPU Solutions",
+   "group": "Memory diagnosis and repair (MATS/MODS)",
+   "stars": 3,
+   "why": "Boot-blocking memory errors on a 3090.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 38,
+   "vid": "GtXR-exWARY",
+   "title": "Can Pliers and Super Glue Fix Memory Errors? RTX 2080 Ti Repair",
+   "source": "GPU Solutions",
+   "group": "Memory diagnosis and repair (MATS/MODS)",
+   "stars": 3,
+   "why": "Unorthodox fixes tested on memory errors.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 39,
+   "vid": "XkYByJKUr08",
+   "title": "RTX 2080 Ti Repair - 2018 Micron Memory Replacement, Artifacts Fix",
+   "source": "GPU Solutions",
+   "group": "Memory diagnosis and repair (MATS/MODS)",
+   "stars": 3,
+   "why": "The known early Micron memory problem on 2080 Ti.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 40,
+   "vid": "VGpekr4MMQk",
+   "title": "Asus Tuf RTX 3060 Ti - Does Hynix X005 Impact Mining and Gaming?",
+   "source": "GPU Solutions",
+   "group": "Memory diagnosis and repair (MATS/MODS)",
+   "stars": 3,
+   "why": "Hynix X005 memory behaviour and the fix.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 41,
+   "vid": "NUcRiPjry40",
+   "title": "Master the Art of Memory Reball - GDDR5, GDDR6, GDDR6X",
+   "source": "GPU Solutions",
+   "group": "BGA rework and bench craft",
+   "stars": 5,
+   "why": "The reball tutorial for exactly the chips the 3070 mod uses.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 42,
+   "vid": "iArDb1-2UvA",
+   "title": "Master the Art of GPU Core Reballing",
+   "source": "GPU Solutions",
+   "group": "BGA rework and bench craft",
+   "stars": 5,
+   "why": "Core reballing end to end; harder than memory, same fundamentals.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 43,
+   "vid": "dIsCaqsKBl4",
+   "title": "How to Reball a GPU Core | Step-by-Step",
+   "source": "GPU Solutions",
+   "group": "BGA rework and bench craft",
+   "stars": 4,
+   "why": "A second full core-reball walkthrough for reps.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 44,
+   "vid": "23DZqXDGq0E",
+   "title": "How to Master GPU Memory Module Removal Like a Technician",
+   "source": "GPU Solutions",
+   "group": "BGA rework and bench craft",
+   "stars": 4,
+   "why": "Clean module removal without lifting pads; the skill before the swap.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 45,
+   "vid": "OnTLb69QiCo",
+   "title": "The Hidden Art of Memory Pad and Broken Trace Repair",
+   "source": "GPU Solutions",
+   "group": "BGA rework and bench craft",
+   "stars": 4,
+   "why": "Fixing lifted pads and broken traces under memory.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 46,
+   "vid": "wQrQjsJTpLM",
+   "title": "How to Set Up Your 3-Zone Rework Station for BGA Removal",
+   "source": "GPU Solutions",
+   "group": "BGA rework and bench craft",
+   "stars": 4,
+   "why": "Preheater setup for safe BGA work.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 47,
+   "vid": "Wu5GY16XTC4",
+   "title": "Mechanic IX5 Ultra Preheater Review | GPU Core Reballing Tested",
+   "source": "GPU Solutions",
+   "group": "BGA rework and bench craft",
+   "stars": 3,
+   "why": "Budget preheater tested on a real core reball.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 48,
+   "vid": "S0SqG7FHGZg",
+   "title": "How to Safely Replace Thermal Pads and Paste",
+   "source": "GPU Solutions",
+   "group": "BGA rework and bench craft",
+   "stars": 3,
+   "why": "Pad thickness and paste done right; needed after any teardown.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 49,
+   "vid": "aH7iXxXg1rA",
+   "title": "RTX 2080 Ti: The Overheating Fix",
+   "source": "GPU Solutions",
+   "group": "BGA rework and bench craft",
+   "stars": 3,
+   "why": "Thermal restoration on a hot 2080 Ti.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 50,
+   "vid": "uskiNdSJ45I",
+   "title": "GPU Dead? 5 Checks Every Repair Tech Should Do First",
+   "source": "GPU Solutions",
+   "group": "Diagnostics fundamentals",
+   "stars": 4,
+   "why": "The five first checks on any dead card; start here.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 51,
+   "vid": "z4OJKYd3kmM",
+   "title": "Finding GPU Short Circuits with the Tool Top T7 IR Camera",
+   "source": "GPU Solutions",
+   "group": "Diagnostics fundamentals",
+   "stars": 4,
+   "why": "Thermal camera short hunting; fast and non-destructive.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 52,
+   "vid": "vLSKNhXiUwc",
+   "title": "Nvidia A2000 GPU Repair - No Schematics",
+   "source": "GPU Solutions",
+   "group": "Diagnostics fundamentals",
+   "stars": 3,
+   "why": "Working without schematics; boardview-only thinking.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 53,
+   "vid": "fIm2zCtftf8",
+   "title": "Why Shipping Your PC With the GPU Installed Could Be Costly",
+   "source": "GPU Solutions",
+   "group": "Diagnostics fundamentals",
+   "stars": 2,
+   "why": "Why cards arrive broken; context for used-card buyers.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 54,
+   "vid": "Crx8EI0SsMU",
+   "title": "Tools I Use to Repair and Upgrade Graphics Cards",
+   "source": "GPU Solutions",
+   "group": "Tools and bench gear",
+   "stars": 4,
+   "why": "His full bench tour; the shopping list for the skills page gear.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 55,
+   "vid": "gYip87YoLSw",
+   "title": "GPU Repair Power Supply Control Unit | Safe Testing Setup",
+   "source": "GPU Solutions",
+   "group": "Tools and bench gear",
+   "stars": 4,
+   "why": "Current-limited testing so a shorted card does not die harder.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 56,
+   "vid": "w23SOOFgCR8",
+   "title": "OWON SPM3103 Bench Power Supply for GPU Repair",
+   "source": "GPU Solutions",
+   "group": "Tools and bench gear",
+   "stars": 3,
+   "why": "Bench PSU review for safe power-up.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 57,
+   "vid": "xLRB_5B38TQ",
+   "title": "How to Build a Custom GPU Testing Power Supply",
+   "source": "GPU Solutions",
+   "group": "Tools and bench gear",
+   "stars": 3,
+   "why": "DIY bench supply build.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 58,
+   "vid": "BgmH4iDvf5k",
+   "title": "LinkMicro LM246M Digital Microscope Review",
+   "source": "GPU Solutions",
+   "group": "Tools and bench gear",
+   "stars": 3,
+   "why": "Beginner microscope for board inspection.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 59,
+   "vid": "JlBAA2HKVmw",
+   "title": "RTX 5090 Aorus Xtreme vs Gaming OC | PCB Teardown",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "What the extra money buys on a 5090 PCB.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 60,
+   "vid": "nKDLY-UB_2s",
+   "title": "RTX 5070 Liquid Damage Repair | Cola Spill, Corroded Pads",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Liquid damage: corroded pads and broken traces rebuilt.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 61,
+   "vid": "VIsOrC5NJzY",
+   "title": "GPU Fans Stuck at Full Speed? Fix It for Under $1 | Zotac RTX 3080",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Cheapest fix on the channel.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 62,
+   "vid": "kXsFv8gtw0g",
+   "title": "RTX 3080 Ti No Display No Fan Spin | Voltage Monitor IC Fix",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "No signs of life traced to a monitor IC.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 63,
+   "vid": "aAe6A7YpMM8",
+   "title": "RTX Pro 6000 Repair | Broken SMD Inductor - Water Block Damage",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Water-block damage on a workstation card.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 64,
+   "vid": "bg1gUR5_-KI",
+   "title": "RTX 5060 No Display Fix | Broken Pad Repair Under GDDR7",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Pad repair under next-gen GDDR7 memory.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 65,
+   "vid": "fQ_8jDsWhws",
+   "title": "RTX 5080 Killed in Shipping, Brought Back to Life",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Shipping damage on a 5080.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 66,
+   "vid": "eAhoJ-n7EGo",
+   "title": "This RTX 5070 Was Damaged in Shipping - Can I Save It?",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Another shipping casualty.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 67,
+   "vid": "7KyG2qtD4Sc",
+   "title": "Gigabyte AORUS RTX 3090 Gaming Box Repair - Short Circuit Fix",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Short hunting in an eGPU enclosure.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 68,
+   "vid": "NRcdcpPqOmU",
+   "title": "RTX 3060 Ti No Display Fix | Hidden 12V Short",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "A short hiding off the beaten path.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 69,
+   "vid": "-FWar0IyYZc",
+   "title": "Nvidia RTX A4000 Short Circuit Repair - Fixed!",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Workstation card short repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 70,
+   "vid": "kzQHt3l-uqo",
+   "title": "Restoring Asus Strix RTX 4090 to Former Glory",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 4,
+   "why": "Hour-long flagship restoration.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 71,
+   "vid": "DlnsM7Z5Q3U",
+   "title": "Palit RTX 3060 Ti Not Detected Repair",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Not-detected diagnosis on a 3060 Ti.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 72,
+   "vid": "DrcYrpzjwI4",
+   "title": "Palit GamingPro RTX 3090 Crashes After Loading to Windows",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Crash-under-load fault finding.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 73,
+   "vid": "jgUijPYR5GA",
+   "title": "MSI RTX 3090 Repair - Dual Short Circuit Fix",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Two shorts, one card.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 74,
+   "vid": "gHIdkcJYDXg",
+   "title": "Gigabyte RTX 3090 Repair - Not Detected Fix",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "3090 not detected.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 75,
+   "vid": "PWJ4eadps84",
+   "title": "MSI Ventus RTX 4090 GPU Repair",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Long Ventus 4090 repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 76,
+   "vid": "gcZWAVHAxmg",
+   "title": "Palit GameRock RTX 3080 Ti Not Detected - Missing Voltage",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Missing rail on a GameRock.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 77,
+   "vid": "VkZcRqmHt48",
+   "title": "Gigabyte RTX 3080 Ti Short Circuit Fix",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Short on a 3080 Ti.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 78,
+   "vid": "cjkAy9f0aFM",
+   "title": "Radeon GPUs: The Display Issue You Didn't Know About",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 2,
+   "why": "AMD display quirk explained.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 79,
+   "vid": "cXy12uUIkgk",
+   "title": "Inno3D RTX 3090 - The Mysterious Short Circuit Fix",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "An elusive 3090 short.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 80,
+   "vid": "xkQLsBDMk-4",
+   "title": "The RX 6800 Problem No One Talks About",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 2,
+   "why": "Known RX 6800 issue.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 81,
+   "vid": "bA69ESv3ESE",
+   "title": "How I Fixed My RTX 3090 Not Detected Issue",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "3090 detection fault.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 82,
+   "vid": "GnzciocILo4",
+   "title": "The Mysterious Case of My Vanished RTX 3090",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "A card that disappeared from the bus.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 83,
+   "vid": "Pzhfb54mHz4",
+   "title": "RTX 4090 X1 to X16 Hidden Fault | Gigabyte RMA Missed Diagnosis",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Lane-width fault the vendor missed.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 84,
+   "vid": "8CWsJYmz7Vk",
+   "title": "How to Fix GPU Running at x2 Instead of x16 | Quadro RTX 4000",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "PCIe lane width restoration.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 85,
+   "vid": "U7tWPIjORiE",
+   "title": "Why Is My Gainward Phoenix RTX 3090 Not Detected",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Another 3090 detection case.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 86,
+   "vid": "eDEDputcrZw",
+   "title": "I Fixed GTX Titan Screen Artifacts Forever",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Artifact fix on a Titan.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 87,
+   "vid": "t8vLGCF17_s",
+   "title": "Gainward RTX 3080 No Display Fix",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "No-display 3080.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 88,
+   "vid": "ylNqiqrjf74",
+   "title": "Why This RTX 3090 Isn't Working",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Open-ended 3090 diagnosis.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 89,
+   "vid": "USfmDHaD0kI",
+   "title": "Does Gigabyte Make Good Graphics Cards? Eagle RTX 3090 Repair",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Repair with build-quality commentary.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 90,
+   "vid": "0BCHby4SEjk",
+   "title": "The Fate If Your GPU Has No Fuses | Colorful RTX 3080 Ti Repair",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Why fuses matter, shown the hard way.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 91,
+   "vid": "keuB-m6J0mM",
+   "title": "Zotac RTX 3090 - PC Does Not Start With This GPU Installed",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Card blocking the whole boot.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 92,
+   "vid": "x-WGcyJyWK0",
+   "title": "MSI Gaming X Trio No Display - HDMI Port Replacement",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Connector-level repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 93,
+   "vid": "J0-KEeAkbOs",
+   "title": "Colorful iGame RTX 3060 - Artifacts After Shipping",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Post-shipping artifacts.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 94,
+   "vid": "pVFplwoa7jo",
+   "title": "XFX Merc RX 6800 XT Not Detected, No Fan Spin - Fix",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "AMD flagship-killer repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 95,
+   "vid": "wsuQUoOI1sY",
+   "title": "Palit RTX 3080 PC Not Booting - Fixing Short Circuit",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Boot-blocking short.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 96,
+   "vid": "ditj5MOx5JE",
+   "title": "Gigabyte 2080 Ti: Missing Components, Blown Resistors, Shorted MOSFET",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Everything wrong at once.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 97,
+   "vid": "osT0WqbdXwU",
+   "title": "PNY XLR8 RTX 4090 Repair - No Display Fix",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "No-display 4090.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 98,
+   "vid": "dmtI6LTeD74",
+   "title": "The Tragic Tale of the Gigabyte 2080 Ti",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Long story repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 99,
+   "vid": "czeSzY-3G98",
+   "title": "Zotac RTX 3060 Twin Edge Repair - Water Damage Resolved",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Water damage on a 3060.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 100,
+   "vid": "Vd4a9wxToV8",
+   "title": "Gigabyte RTX 3060 Ti Not Detected - Identifying Missing Components",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "Missing-component diagnosis.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 101,
+   "vid": "dRHID-cSgWM",
+   "title": "I Fixed My RX 6700 XT Not Detected Issue",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "AMD not-detected fix.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 102,
+   "vid": "yG4LOqMFQL4",
+   "title": "Why Your RTX 3080 Isn't Working",
+   "source": "GPU Solutions",
+   "group": "Repair walkthroughs",
+   "stars": 3,
+   "why": "3080 fault walkthrough.",
+   "release": "2026-12-10"
+  }
+ ]
+}
