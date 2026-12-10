@@ -1,0 +1,745 @@
+{
+ "note": "High-volume repair shop channel: mail-in board repairs from GPUs to consoles to aircraft avionics, plus unusually honest videos about running a repair business. 1.3K videos in total; this is a rated selection of the best GPU work, technique and shop stories from his Popular and Latest tabs.",
+ "items": [
+  {
+   "order": 1,
+   "vid": "iq8vTfaTpIk",
+   "title": "3 Dead RTX 5090 GPUs?! Gigabyte Shunt Mod Disaster",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 4,
+   "why": "Current-flagship cards killed by a shunt mod; what not to do.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 2,
+   "vid": "KftGf385lsc",
+   "title": "Why Would Anyone Do This to an $8,000 GPU?",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 4,
+   "why": "High-end card abuse and the aftermath.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 3,
+   "vid": "Ecd1Huk1c20",
+   "title": "Rare $5,000 GPU Destroyed - Only 1,300 Made",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 4,
+   "why": "Saving a genuinely rare card.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 4,
+   "vid": "ygXNzhH8lqs",
+   "title": "GeForce RTX 3090 No Display Repair",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 4,
+   "why": "His most-watched GPU repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 5,
+   "vid": "2htVCQOv0LQ",
+   "title": "RTX 3090 Blew Out After Liquid Metal",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 4,
+   "why": "Liquid-metal damage, and why he avoids it.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 6,
+   "vid": "VIsUVBswnP0",
+   "title": "Gigabyte RTX 3090 Repair - No Power, Not Detected",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "3090 no-power.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 7,
+   "vid": "rXMfLsHR-Vk",
+   "title": "Gigabyte RTX 3090 Repair Part 2 - No Power, Not Detected",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "The follow-up.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 8,
+   "vid": "_Nl8z5qzuSw",
+   "title": "EVGA 3090 FTW3 Red Light, No Display - Capacitor Exploded",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Cap explodes mid-repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 9,
+   "vid": "sUH_HvXXtQM",
+   "title": "EVGA 3090 FTW3 Ultra Repair: Capacitor Explosion Nearly Hit Me",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "The other angle of a violent failure.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 10,
+   "vid": "aYrvnakJQLc",
+   "title": "EVGA 3090 XC3 Beast Gone Bad",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "XC3 3090 repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 11,
+   "vid": "A9j7gnfjVwc",
+   "title": "Gigabyte 3090 Graphics Card Repair",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Another Gigabyte 3090.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 12,
+   "vid": "6H9XeH8G_mM",
+   "title": "We Received 19 Cracked 4090 Cards - Who's to Blame",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 4,
+   "why": "Bulk 4090 failures and the pattern behind them.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 13,
+   "vid": "nplGX4SqABw",
+   "title": "Three 4090 Melted Connectors",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 4,
+   "why": "The 12VHPWR problem on camera.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 14,
+   "vid": "mKqC2wJIeEI",
+   "title": "Melting 4090 and CableMod - JayzTwoCents and Gamers Nexus Response",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "The connector saga, with receipts.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 15,
+   "vid": "NgJgoIWP9fA",
+   "title": "4090s Still Melting",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "The problem that will not die.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 16,
+   "vid": "JLjn06y2Z-s",
+   "title": "Gigabyte Aorus 4090 Power Connector Repair",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Connector replacement done right.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 17,
+   "vid": "jFr0Hb_S9UU",
+   "title": "Notorious RTX 4080 Repair - Connectors Breaking Like Glass",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "4080 connector failures.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 18,
+   "vid": "jRjVRLM9dWw",
+   "title": "GIGABYTE Refused Warranty! Dead RTX 4080",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Warranty-denied 4080.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 19,
+   "vid": "qWwVpnYlySw",
+   "title": "GIGABYTE Refused Warranty for Both 3080 & 3090",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Two refusals, two repairs.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 20,
+   "vid": "FVITWXF8z8s",
+   "title": "GIGABYTE Nvidia RTX 3080 Repair",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "3080 repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 21,
+   "vid": "80n4RiSzbqk",
+   "title": "Nvidia RTX 3080Ti Repair",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "3080 Ti repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 22,
+   "vid": "BnrGIT2AYOg",
+   "title": "ASUS TUF RTX 3080 V2 OC Repair - Damaged During Thermal Paste",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "User-service damage on a TUF card.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 23,
+   "vid": "vzsPSHN6uCo",
+   "title": "Gigabyte 6900 XT Repair - Black Screen",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "AMD flagship black screen.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 24,
+   "vid": "imidPluSN2c",
+   "title": "EVGA GTX 1080 Ti Not Detected, No Signal",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "1080 Ti not detected.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 25,
+   "vid": "rmfek1m3UPE",
+   "title": "GTX 1080 FE Not Detected - You'll Be Surprised Why",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "A surprising cause.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 26,
+   "vid": "2V5FhaRzVoM",
+   "title": "MSI GTX 1080 Repair - No Power, Not Detected",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "1080 no-power.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 27,
+   "vid": "hEalrhU_hGI",
+   "title": "I Opened This GPU and LOST MY MIND (ZOTAC Disaster)",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 4,
+   "why": "The Zotac horror show.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 28,
+   "vid": "YggaUDaZ01E",
+   "title": "He Paid for a GPU Repair - This Is What He Got (7900)",
+   "source": "NorthridgeFix",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Botched prior repair on a 7900.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 29,
+   "vid": "zdvvk0NdAy0",
+   "title": "How to Solder and Desolder BGA Chips",
+   "source": "NorthridgeFix",
+   "group": "Soldering, BGA and rework craft",
+   "stars": 5,
+   "why": "His core BGA tutorial; directly feeds Skill 3.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 30,
+   "vid": "l0csCh3A8OM",
+   "title": "Choosing the Right Soldering Iron Tip - Sizes and Thermal Properties",
+   "source": "NorthridgeFix",
+   "group": "Soldering, BGA and rework craft",
+   "stars": 4,
+   "why": "Tip selection actually explained.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 31,
+   "vid": "NfkXitg5R4I",
+   "title": "Why I Prefer an HDMI Microscope Over a Binocular Stereoscope",
+   "source": "NorthridgeFix",
+   "group": "Soldering, BGA and rework craft",
+   "stars": 3,
+   "why": "Bench microscope comparison.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 32,
+   "vid": "ylY-AlNkLHE",
+   "title": "M.2 NVME SSD Repair - Reballing a Chip the Size of a Letter",
+   "source": "NorthridgeFix",
+   "group": "Soldering, BGA and rework craft",
+   "stars": 4,
+   "why": "Tiny-chip reballing, same motion as VRAM.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 33,
+   "vid": "tnFKQpxBbNs",
+   "title": "BGA Chip Soldering - s7 Black Screen Data Job",
+   "source": "NorthridgeFix",
+   "group": "Soldering, BGA and rework craft",
+   "stars": 4,
+   "why": "BGA work for a data rescue.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 34,
+   "vid": "OVCIm_tciJU",
+   "title": "Xbox One X Repair - New Way to Solder HDMI Without the Mess",
+   "source": "NorthridgeFix",
+   "group": "Soldering, BGA and rework craft",
+   "stars": 3,
+   "why": "Connector soldering technique.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 35,
+   "vid": "ug4cH3KDHro",
+   "title": "How to Fix a Broken Pin on a CPU - Ryzen 5900X",
+   "source": "NorthridgeFix",
+   "group": "Soldering, BGA and rework craft",
+   "stars": 3,
+   "why": "CPU pin reconstruction.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 36,
+   "vid": "u-zHT9SU6mc",
+   "title": "JayzTwoCents CPU Broken Pin Repair Fail - What Went Wrong",
+   "source": "NorthridgeFix",
+   "group": "Soldering, BGA and rework craft",
+   "stars": 3,
+   "why": "Post-mortem of a famous failed fix.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 37,
+   "vid": "pEhXwfPScxU",
+   "title": "GIGABYTE Z390 AORUS CPU Socket Bent and Damaged Pins",
+   "source": "NorthridgeFix",
+   "group": "Soldering, BGA and rework craft",
+   "stars": 3,
+   "why": "Socket pin repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 38,
+   "vid": "A24YSrwpFvU",
+   "title": "Ryzen 9 Damaged CPU - Is It Fixable?",
+   "source": "NorthridgeFix",
+   "group": "Soldering, BGA and rework craft",
+   "stars": 3,
+   "why": "CPU-level repair attempt.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 39,
+   "vid": "XnMbosd9cbI",
+   "title": "Intel 13900KS Repair - Components Ripped Off",
+   "source": "NorthridgeFix",
+   "group": "Soldering, BGA and rework craft",
+   "stars": 3,
+   "why": "Ripped-component rebuild on a flagship CPU.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 40,
+   "vid": "Hr6SgvLWi8M",
+   "title": "Intel Xeon 8180 28-Core CPU Repair",
+   "source": "NorthridgeFix",
+   "group": "Soldering, BGA and rework craft",
+   "stars": 3,
+   "why": "Big-socket CPU work.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 41,
+   "vid": "q0jJc_N_OtE",
+   "title": "Intel i9 13900K Won't POST After Lapping",
+   "source": "NorthridgeFix",
+   "group": "Soldering, BGA and rework craft",
+   "stars": 3,
+   "why": "Lapping damage.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 42,
+   "vid": "tLPeG2YVM3Y",
+   "title": "Asus Laptop No Power - How MOSFETs Work and Short Circuit Diagnosis",
+   "source": "NorthridgeFix",
+   "group": "Diagnosis: shorts, MOSFETs and thermal cameras",
+   "stars": 5,
+   "why": "MOSFET theory plus live short hunting; his best teaching video.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 43,
+   "vid": "XBAn2Ck8GeE",
+   "title": "HP Laptop No Power - Watch a Component Blow on Camera",
+   "source": "NorthridgeFix",
+   "group": "Diagnosis: shorts, MOSFETs and thermal cameras",
+   "stars": 4,
+   "why": "Voltage injection with visible confirmation.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 44,
+   "vid": "BTInQNGi36s",
+   "title": "How to Test for a Bad MOSFET - Asus GL502v No Power",
+   "source": "NorthridgeFix",
+   "group": "Diagnosis: shorts, MOSFETs and thermal cameras",
+   "stars": 4,
+   "why": "MOSFET testing as a standalone skill.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 45,
+   "vid": "EqcP-jyaxt4",
+   "title": "HP Pavilion No Power - Voltage Injection and Thermal Camera",
+   "source": "NorthridgeFix",
+   "group": "Diagnosis: shorts, MOSFETs and thermal cameras",
+   "stars": 4,
+   "why": "The inject-and-scan workflow.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 46,
+   "vid": "sjd294_d9pY",
+   "title": "Chip Blew Up During Repair - Asus ROG Zephyrus GU502",
+   "source": "NorthridgeFix",
+   "group": "Diagnosis: shorts, MOSFETs and thermal cameras",
+   "stars": 3,
+   "why": "When the board fights back.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 47,
+   "vid": "57tU30S8da8",
+   "title": "HP Laptop Damage Beyond Repair - 500C and the Chip Won't Move",
+   "source": "NorthridgeFix",
+   "group": "Diagnosis: shorts, MOSFETs and thermal cameras",
+   "stars": 3,
+   "why": "Knowing when to stop.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 48,
+   "vid": "pbYWw5XwT5Y",
+   "title": "UNI-T UTi260B Thermal Camera Review",
+   "source": "NorthridgeFix",
+   "group": "Diagnosis: shorts, MOSFETs and thermal cameras",
+   "stars": 3,
+   "why": "Budget thermal camera verdict.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 49,
+   "vid": "7HMKphim2jg",
+   "title": "Samsung 860 Evo SSD Repair - Data Recovery Lab Said Impossible",
+   "source": "NorthridgeFix",
+   "group": "Data recovery",
+   "stars": 4,
+   "why": "Beating a professional lab's verdict.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 50,
+   "vid": "e_oBQ2UFZSU",
+   "title": "Crucial SSD Drive Failed - Can We Save Data?",
+   "source": "NorthridgeFix",
+   "group": "Data recovery",
+   "stars": 3,
+   "why": "SSD data rescue.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 51,
+   "vid": "B_RqVD66VT0",
+   "title": "Broken USB 3.0 Flash Drive Data Recovery",
+   "source": "NorthridgeFix",
+   "group": "Data recovery",
+   "stars": 3,
+   "why": "Tricky flash recovery.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 52,
+   "vid": "fz8ggl8_4yg",
+   "title": "M.2 NVME SSD Drive Repair - Is Data Recovery Possible?",
+   "source": "NorthridgeFix",
+   "group": "Data recovery",
+   "stars": 3,
+   "why": "NVME recovery.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 53,
+   "vid": "Q5LrxeRY4NQ",
+   "title": "Samsung M.2 SSD Repair - Not Recognized",
+   "source": "NorthridgeFix",
+   "group": "Data recovery",
+   "stars": 3,
+   "why": "Unrecognized M.2.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 54,
+   "vid": "YINVZEHtx_g",
+   "title": "Seagate 2TB Hard Drive Smoked - Can We Save Data?",
+   "source": "NorthridgeFix",
+   "group": "Data recovery",
+   "stars": 3,
+   "why": "Smoked drive rescue.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 55,
+   "vid": "J-t-Qcq3vVQ",
+   "title": "1TB Hard Drive Not Spinning - Repair and Recovery in 6 Minutes",
+   "source": "NorthridgeFix",
+   "group": "Data recovery",
+   "stars": 3,
+   "why": "The fast one.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 56,
+   "vid": "TnUSV8SzU10",
+   "title": "Seagate Data Recovery by Swapping Boards and Firmware",
+   "source": "NorthridgeFix",
+   "group": "Data recovery",
+   "stars": 4,
+   "why": "Board swap plus firmware move; the real procedure.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 57,
+   "vid": "6Pa-CGzRsG4",
+   "title": "USB Flash Drive Failed Suddenly - Repair and Data Recovery",
+   "source": "NorthridgeFix",
+   "group": "Data recovery",
+   "stars": 3,
+   "why": "Sudden-death flash drive.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 58,
+   "vid": "vRD3ZMV2t2c",
+   "title": "PS5 Disaster Repair - What Have They Done",
+   "source": "NorthridgeFix",
+   "group": "Console and odd-job rescues",
+   "stars": 3,
+   "why": "A mangled PS5.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 59,
+   "vid": "LBJiD2e-d0Q",
+   "title": "PS5 Repair - Sony Refused to Fix It",
+   "source": "NorthridgeFix",
+   "group": "Console and odd-job rescues",
+   "stars": 3,
+   "why": "Warranty-refused PS5.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 60,
+   "vid": "beXTdyZr2Fo",
+   "title": "PS5 Repair - Turns On for 2 Seconds Then Off",
+   "source": "NorthridgeFix",
+   "group": "Console and odd-job rescues",
+   "stars": 3,
+   "why": "Classic PS5 symptom.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 61,
+   "vid": "8popEGrspt8",
+   "title": "Horrific PS5 Repair Attempt",
+   "source": "NorthridgeFix",
+   "group": "Console and odd-job rescues",
+   "stars": 3,
+   "why": "Prior-repair nightmare.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 62,
+   "vid": "ZpO3f5_f_Xo",
+   "title": "Nintendo Switch Liquid Damage Repair",
+   "source": "NorthridgeFix",
+   "group": "Console and odd-job rescues",
+   "stars": 3,
+   "why": "Liquid damage he almost refused.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 63,
+   "vid": "HMuP5f1lAys",
+   "title": "Xbox One S No Power - Components Keep Shorting Out",
+   "source": "NorthridgeFix",
+   "group": "Console and odd-job rescues",
+   "stars": 3,
+   "why": "Recurring short.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 64,
+   "vid": "e9KonPRCmk4",
+   "title": "Super Expensive Ferretti Yacht Motherboard Repair",
+   "source": "NorthridgeFix",
+   "group": "Console and odd-job rescues",
+   "stars": 4,
+   "why": "A yacht board on a 3-hour deadline.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 65,
+   "vid": "B5vc0jD3uQA",
+   "title": "Fixing a $10,000,000 Cessna Citation De-Ice Circuit",
+   "source": "NorthridgeFix",
+   "group": "Console and odd-job rescues",
+   "stars": 4,
+   "why": "Avionics repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 66,
+   "vid": "HF3hwZAEC7Y",
+   "title": "FAA Surprise Visit After We Repaired an Aircraft Board",
+   "source": "NorthridgeFix",
+   "group": "Console and odd-job rescues",
+   "stars": 4,
+   "why": "The follow-up every avionics tech dreads.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 67,
+   "vid": "C1oqFmtatEk",
+   "title": "Starlink Repair - Digi-Key Refused My Order",
+   "source": "NorthridgeFix",
+   "group": "Console and odd-job rescues",
+   "stars": 3,
+   "why": "Starlink dish board repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 68,
+   "vid": "PW4B2AK-hVw",
+   "title": "We Got Sued and the Verdict Is Out",
+   "source": "NorthridgeFix",
+   "group": "The repair business",
+   "stars": 4,
+   "why": "The lawsuit saga, resolved.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 69,
+   "vid": "MdRbg0vLeH8",
+   "title": "We Got Sued Again and the Verdict Is",
+   "source": "NorthridgeFix",
+   "group": "The repair business",
+   "stars": 3,
+   "why": "Round two.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 70,
+   "vid": "l8-ALz49QjQ",
+   "title": "My Struggles Starting a Repair Business Which Later Turned Into Success",
+   "source": "NorthridgeFix",
+   "group": "The repair business",
+   "stars": 4,
+   "why": "The origin story.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 71,
+   "vid": "89lxHSVh8ks",
+   "title": "Charging a No-Fix Fee and Why Answering Calls Is a Bad Idea",
+   "source": "NorthridgeFix",
+   "group": "The repair business",
+   "stars": 3,
+   "why": "Shop policy lessons.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 72,
+   "vid": "Q6lussfS0yA",
+   "title": "When Customers De-Value Your Experience: 'It's an Easy Fix'",
+   "source": "NorthridgeFix",
+   "group": "The repair business",
+   "stars": 3,
+   "why": "Pricing your skill.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 73,
+   "vid": "BiNkY2VAgjM",
+   "title": "You Stole a Part From My Laptop - Responding to a Negative Review",
+   "source": "NorthridgeFix",
+   "group": "The repair business",
+   "stars": 3,
+   "why": "Handling accusations.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 74,
+   "vid": "20ESW-xPfe8",
+   "title": "Why Electronics Repair Shops Are Closing",
+   "source": "NorthridgeFix",
+   "group": "The repair business",
+   "stars": 3,
+   "why": "Industry economics with Louis Rossmann context.",
+   "release": "2026-12-10"
+  }
+ ]
+}

@@ -1,0 +1,646 @@
+{
+ "note": "Component-level GPU diagnosis specialist: methodical, schematic-and-oscilloscope repairs of graphics cards, and the reference guide for MATS memory testing. Low flash, high signal. All 64 videos, grouped and rated.",
+ "items": [
+  {
+   "order": 1,
+   "vid": "vP9ja6OYLAY",
+   "title": "Diagnosing Memory Corruption with MATS",
+   "source": "Tech Cemetery",
+   "group": "Guides and multi-card clinics",
+   "stars": 5,
+   "why": "The reference MATS walkthrough; how to read which chip or channel is bad.",
+   "release": "2026-12-10",
+   "also": "3070 VRAM Mod skill"
+  },
+  {
+   "order": 2,
+   "vid": "C4mHH5GzUsc",
+   "title": "Repairing Graphics Cards #1 - GTX 1080, 2x GTX 1070, Vega 56, RTX 2080",
+   "source": "Tech Cemetery",
+   "group": "Guides and multi-card clinics",
+   "stars": 4,
+   "why": "Four cards in one sitting; watch his triage order.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 3,
+   "vid": "E8ZRWwkYVkc",
+   "title": "Repairing Graphics Cards #2 - GTX 1070, RX 5600 XT, Vega 64, RTX 3090",
+   "source": "Tech Cemetery",
+   "group": "Guides and multi-card clinics",
+   "stars": 4,
+   "why": "Second multi-card clinic, wider fault spread.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 4,
+   "vid": "iDanOVvwvGI",
+   "title": "Repairing Graphics Cards #3 - RTX 2070, GTX 1080 Ti, RX 470, GTX 1660 Ti",
+   "source": "Tech Cemetery",
+   "group": "Guides and multi-card clinics",
+   "stars": 4,
+   "why": "Third clinic; fastest diagnosis reps of the series.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 5,
+   "vid": "MUG3czXmIDo",
+   "title": "RTX 3080 Ti Diagnosis - Backwards Inserted Mining Riser",
+   "source": "Tech Cemetery",
+   "group": "RTX 30-series repairs",
+   "stars": 4,
+   "why": "Mining-riser damage; what a backwards insert kills.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 6,
+   "vid": "6QmZ2tBK-Qc",
+   "title": "EVGA RTX 3090 Kingpin Repair - Code 43",
+   "source": "Tech Cemetery",
+   "group": "RTX 30-series repairs",
+   "stars": 4,
+   "why": "Code 43 on a halo card traced properly.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 7,
+   "vid": "GTgDEYLE1Ic",
+   "title": "RTX 3090 Repair - Hangs on POST",
+   "source": "Tech Cemetery",
+   "group": "RTX 30-series repairs",
+   "stars": 4,
+   "why": "POST hang run to ground.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 8,
+   "vid": "5KHNFKZy_oo",
+   "title": "Alienware RTX 3080 Repair - Crash Under Load",
+   "source": "Tech Cemetery",
+   "group": "RTX 30-series repairs",
+   "stars": 4,
+   "why": "Load-only crash; the hardest class of fault.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 9,
+   "vid": "rivo-BkhIQY",
+   "title": "Zotac RTX 3080 Amp Holo Repair - Not Detected",
+   "source": "Tech Cemetery",
+   "group": "RTX 30-series repairs",
+   "stars": 3,
+   "why": "Not-detected 3080.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 10,
+   "vid": "c-pYHvMTRyc",
+   "title": "MSI RTX 3070 Gaming X Trio Repair - Not Detected",
+   "source": "Tech Cemetery",
+   "group": "RTX 30-series repairs",
+   "stars": 4,
+   "why": "3070 diagnosis, directly relevant to the mod board.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 11,
+   "vid": "vDtsPSProjU",
+   "title": "Asus RTX 3090 TUF Repair - Not Detected",
+   "source": "Tech Cemetery",
+   "group": "RTX 30-series repairs",
+   "stars": 3,
+   "why": "TUF 3090 not detected.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 12,
+   "vid": "6ipPQOujMfo",
+   "title": "Gigabyte RTX 3080 Gaming OC Repair",
+   "source": "Tech Cemetery",
+   "group": "RTX 30-series repairs",
+   "stars": 3,
+   "why": "Gaming OC 3080 repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 13,
+   "vid": "r6BpLZGbpKY",
+   "title": "MSI RTX 3090 'Repair'",
+   "source": "Tech Cemetery",
+   "group": "RTX 30-series repairs",
+   "stars": 3,
+   "why": "A 3090 that fights back.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 14,
+   "vid": "oewe2VzHHCQ",
+   "title": "Nvidia Titan X Pascal Repair - Unstable at Idle, Stable at Load",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 4,
+   "why": "Inverted stability pattern; unusual and well argued.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 15,
+   "vid": "OI_K9X7OedE",
+   "title": "GTX 1080 Ti Repair - Code 43, Artifacting",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 4,
+   "why": "Classic 1080 Ti failure mode.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 16,
+   "vid": "zrSctotBEFw",
+   "title": "Galax GTX 1080 Ti Hall of Fame Repair - POSTs With No Image",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "No-image POST on a HOF card.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 17,
+   "vid": "e4CvZl-7it4",
+   "title": "EVGA GTX 1080 Ti FTW3 Repair - Crash on Driver Install",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 4,
+   "why": "Crash exactly at driver load; narrows to memory init.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 18,
+   "vid": "vC7z-6yzYTc",
+   "title": "EVGA RTX 2080 XC Repair - Random Crashing",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "Random-crash 2080.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 19,
+   "vid": "aJTIWRBy8zM",
+   "title": "Asus RTX 2080 Ti Turbo Repair - Artifacting, Code 43, Low Resolution",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 4,
+   "why": "Three symptoms, one cause.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 20,
+   "vid": "9M2KMsNEBzA",
+   "title": "EVGA GTX 1080 SC Repair - Code 43",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "1080 code 43.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 21,
+   "vid": "Ig6W-0-3JWU",
+   "title": "MSI RTX 2080 Ventus Repair - Not Detected",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "Ventus 2080 not detected.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 22,
+   "vid": "70DDUDmrY8w",
+   "title": "Asus Strix GTX 1080 Ti Repair - Stuck at 139mhz",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 4,
+   "why": "Clock-stuck fault plus detection issues.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 23,
+   "vid": "yxKX_wVKVGg",
+   "title": "Nvidia RTX 2080 Ti Repair - Not Detected",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "FE 2080 Ti not detected.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 24,
+   "vid": "bF3dfLjaplo",
+   "title": "GTX 1080 Ti Repair - Code 43, 0W Power Consumption",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 4,
+   "why": "Zero-watt symptom decoded.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 25,
+   "vid": "phuVDZm9-Zk",
+   "title": "EVGA GTX 1080 Ti SC2 Diagnosis - Mining Riser Inserted Backwards",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "Second backwards-riser casualty.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 26,
+   "vid": "hzBZM6-QJzs",
+   "title": "EVGA GTX 1080 Ti SC Black Diagnosis - Not Detected",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "SC Black not detected.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 27,
+   "vid": "ZWsoesfF16M",
+   "title": "EVGA RTX 2080 Repair - Not Detected",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "2080 not detected.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 28,
+   "vid": "5DwaDs74qU4",
+   "title": "GTX 1080 Repair #2 - Computer Won't Power On",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "Card killing the whole boot.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 29,
+   "vid": "dyX-fvJIiss",
+   "title": "EVGA GTX 1070 FTW Repair #2",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "1070 FTW follow-up.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 30,
+   "vid": "czZUU3-VabA",
+   "title": "GTX 1080 Repair #1 - Not Detected",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "1080 not detected.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 31,
+   "vid": "wDG_4Y7GoC0",
+   "title": "GTX Titan X Pascal Diagnosis - Max Fan Spin",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "Max-fan no-display Titan.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 32,
+   "vid": "9fKbpZI-ltY",
+   "title": "EVGA GTX 970 SC Repair - Not Detected",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "970 not detected.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 33,
+   "vid": "0HiXeF7RPlU",
+   "title": "Zotac GTX 1080 Mini Repair - Memory Stuck at 405mhz",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 4,
+   "why": "Memory clock stuck low; relevant to post-mod checks.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 34,
+   "vid": "xqEASY-0E44",
+   "title": "EVGA GTX 1080 Ti SC Repair #2 - Computer Won't Turn On",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "1080 Ti SC part 2.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 35,
+   "vid": "ISjqACSMsC4",
+   "title": "EVGA GTX 1070 Ti SC Repair - PCB",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "PCB-level 1070 Ti work.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 36,
+   "vid": "N9_r0_WaCHQ",
+   "title": "EVGA GTX 1080 Ti SC Repair #1",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "1080 Ti SC part 1.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 37,
+   "vid": "hov0JJpFPoI",
+   "title": "Asus Strix GTX 1080 Ti Repair #1",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "Strix 1080 Ti part 1.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 38,
+   "vid": "Fe0Txtd9ilk",
+   "title": "RTX 2070 Diagnosis - No POST",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "No-POST 2070.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 39,
+   "vid": "HITtZrwJjc4",
+   "title": "Zotac GTX 1070 Repair - Fans Spin, Error 43",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "Fans-spin error-43 1070.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 40,
+   "vid": "qjdvbV9DCUM",
+   "title": "EVGA GTX 1070 FTW Repair #1 - No Fan Spin",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "No-fan-spin 1070 FTW.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 41,
+   "vid": "HqFHJCAjYW8",
+   "title": "MSI GTX 970 Repair - Artifacting",
+   "source": "Tech Cemetery",
+   "group": "GTX 10 and 20-series repairs",
+   "stars": 3,
+   "why": "Artifacting 970.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 42,
+   "vid": "1wQbn6q1ED0",
+   "title": "Radeon VII Diagnosis - Not Detected, Code 43",
+   "source": "Tech Cemetery",
+   "group": "AMD Radeon repairs",
+   "stars": 4,
+   "why": "Rare Radeon VII diagnosis.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 43,
+   "vid": "supu7YeNTfw",
+   "title": "Sapphire RX 580 Pulse Repair - Not Detected",
+   "source": "Tech Cemetery",
+   "group": "AMD Radeon repairs",
+   "stars": 3,
+   "why": "RX 580 not detected.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 44,
+   "vid": "DBsH0sgmW7Y",
+   "title": "AMD RX Vega 64 Repair - Not Detected",
+   "source": "Tech Cemetery",
+   "group": "AMD Radeon repairs",
+   "stars": 3,
+   "why": "Vega 64 not detected.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 45,
+   "vid": "oKJNyjfQWEc",
+   "title": "PowerColor Vega 64 Red Devil Diagnosis - Not Detected",
+   "source": "Tech Cemetery",
+   "group": "AMD Radeon repairs",
+   "stars": 3,
+   "why": "Red Devil Vega diagnosis.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 46,
+   "vid": "38Dtal7wQDU",
+   "title": "PowerColor Vega 64 Red Devil Repair - Not Detected",
+   "source": "Tech Cemetery",
+   "group": "AMD Radeon repairs",
+   "stars": 3,
+   "why": "Red Devil Vega repair proper.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 47,
+   "vid": "VWDYmCmIde4",
+   "title": "Sapphire RX 580 Pulse Repair - Artifacting",
+   "source": "Tech Cemetery",
+   "group": "AMD Radeon repairs",
+   "stars": 3,
+   "why": "Artifacting RX 580.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 48,
+   "vid": "Oc4WfmkK82Q",
+   "title": "Sapphire RX 6800 Pulse Repair",
+   "source": "Tech Cemetery",
+   "group": "AMD Radeon repairs",
+   "stars": 3,
+   "why": "RX 6800 Pulse.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 49,
+   "vid": "ly40lhyzyiA",
+   "title": "Sapphire RX 6800 Nitro+ Repair - No Power",
+   "source": "Tech Cemetery",
+   "group": "AMD Radeon repairs",
+   "stars": 3,
+   "why": "No-power Nitro+.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 50,
+   "vid": "pZknzqXw6WM",
+   "title": "Sapphire R9 390 Nitro Repair - Not Detected",
+   "source": "Tech Cemetery",
+   "group": "AMD Radeon repairs",
+   "stars": 3,
+   "why": "R9 390 not detected.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 51,
+   "vid": "JFN2aWe79ig",
+   "title": "PowerColor RX 6900 XT Red Devil Diagnosis",
+   "source": "Tech Cemetery",
+   "group": "AMD Radeon repairs",
+   "stars": 3,
+   "why": "6900 XT won't power.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 52,
+   "vid": "yVUyh3EcSqc",
+   "title": "XFX RX 580 GTS Repair #1 - Not Detected",
+   "source": "Tech Cemetery",
+   "group": "AMD Radeon repairs",
+   "stars": 3,
+   "why": "RX 580 GTS part 1.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 53,
+   "vid": "5oD69tIrU7c",
+   "title": "XFX RX 580 GTS Repair #2",
+   "source": "Tech Cemetery",
+   "group": "AMD Radeon repairs",
+   "stars": 3,
+   "why": "RX 580 GTS part 2.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 54,
+   "vid": "R8zXFcxyWc0",
+   "title": "Sapphire RX 580 Pulse Repair - No Power",
+   "source": "Tech Cemetery",
+   "group": "AMD Radeon repairs",
+   "stars": 3,
+   "why": "No-power RX 580.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 55,
+   "vid": "5T4zw7Qd31g",
+   "title": "Alienware Area 51M Laptop Repair #3 - No Power",
+   "source": "Tech Cemetery",
+   "group": "Laptops, consoles and everything else",
+   "stars": 3,
+   "why": "Area 51M part 3.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 56,
+   "vid": "CAfnp2dSUzo",
+   "title": "Alienware Area 51M R1 Repair #1 - Intermittent",
+   "source": "Tech Cemetery",
+   "group": "Laptops, consoles and everything else",
+   "stars": 3,
+   "why": "Area 51M part 1.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 57,
+   "vid": "yiMPF9Fn9ac",
+   "title": "Alienware Area 51M R1 Repair #2 - No Power",
+   "source": "Tech Cemetery",
+   "group": "Laptops, consoles and everything else",
+   "stars": 3,
+   "why": "Area 51M part 2.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 58,
+   "vid": "fU5Sjsh3qJE",
+   "title": "Alienware M15 R3 Repair - Artifacting, Code 43",
+   "source": "Tech Cemetery",
+   "group": "Laptops, consoles and everything else",
+   "stars": 3,
+   "why": "Laptop GPU artifacting.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 59,
+   "vid": "-fL6WrVEA-Y",
+   "title": "Xbox One X Repair - No Display",
+   "source": "Tech Cemetery",
+   "group": "Laptops, consoles and everything else",
+   "stars": 3,
+   "why": "The 'unplug the network cable' Xbox.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 60,
+   "vid": "4pjNql4h6Dw",
+   "title": "PS4 Pro Repair - No Power, No Disc Feed",
+   "source": "Tech Cemetery",
+   "group": "Laptops, consoles and everything else",
+   "stars": 3,
+   "why": "Two-fault PS4 Pro.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 61,
+   "vid": "NqhMl3aWJeg",
+   "title": "PS4 Repair - Cockroaches, No Display",
+   "source": "Tech Cemetery",
+   "group": "Laptops, consoles and everything else",
+   "stars": 3,
+   "why": "Yes, actual cockroaches.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 62,
+   "vid": "BPnwZmVJyjw",
+   "title": "Lenovo Legion 5 17ACH6H Repair - No Power",
+   "source": "Tech Cemetery",
+   "group": "Laptops, consoles and everything else",
+   "stars": 3,
+   "why": "Legion no-power.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 63,
+   "vid": "rfOR70vOUjE",
+   "title": "XP Deus Metal Detector Remote Repair",
+   "source": "Tech Cemetery",
+   "group": "Laptops, consoles and everything else",
+   "stars": 2,
+   "why": "Odd-job remote repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 64,
+   "vid": "PtSNcZLyNaU",
+   "title": "MSI B450 Tomahawk Max Repair - Won't Power On With CPU Installed",
+   "source": "Tech Cemetery",
+   "group": "Laptops, consoles and everything else",
+   "stars": 3,
+   "why": "Board fine until the CPU goes in.",
+   "release": "2026-12-10"
+  }
+ ]
+}

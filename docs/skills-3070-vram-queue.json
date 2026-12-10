@@ -124,7 +124,8 @@
    "stars": 4,
    "why": "The original 3070 16GB proof; Russian audio, watch for the strap/resistor steps.",
    "group": "Skill 3: BGA rework + the VRAM swap (+~S$190-295)",
-   "release": "2026-12-10"
+   "release": "2026-12-10",
+   "also": "VIK-on"
   },
   {
    "order": 12,
@@ -190,7 +191,8 @@
    "stars": 4,
    "why": "Running MATS to find which memory channel or chip is bad after the swap.",
    "group": "Skill 5: Test + stabilise (free)",
-   "release": "2026-12-10"
+   "release": "2026-12-10",
+   "also": "Tech Cemetery"
   },
   {
    "order": 18,

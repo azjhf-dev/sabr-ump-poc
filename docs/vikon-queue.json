@@ -1,0 +1,696 @@
+{
+ "note": "The VRAM-upgrade pioneer: first to double GPU memory on camera, from the 2080 Ti 22GB to the RTX 3070 16GB mod this site's skill path is built on. Russian audio; auto-translated subtitles hold up fine. On hiatus since May 2026, kept as an archive. All 69 long-form videos, grouped and rated.",
+ "items": [
+  {
+   "order": 1,
+   "vid": "3YiJovZRUv0",
+   "title": "I Bought an RTX 4090 and Doubled Its Memory",
+   "source": "VIK-on",
+   "group": "VRAM upgrade pioneer",
+   "stars": 5,
+   "why": "The 48GB 4090 mod; the state of the art before the hiatus.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 2,
+   "vid": "8IY_bfOyARQ",
+   "title": "Restoring an RTX 2080 Ti and Upgrading to 22GB",
+   "source": "VIK-on",
+   "group": "VRAM upgrade pioneer",
+   "stars": 5,
+   "why": "His first big VRAM doubling; the template for everything after.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 3,
+   "vid": "ZirKi6P3nlc",
+   "title": "RTX 2070 16GB Upgrade - First and Only",
+   "source": "VIK-on",
+   "group": "VRAM upgrade pioneer",
+   "stars": 4,
+   "why": "The 2070 16GB proof of concept.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 4,
+   "vid": "14jzlR4yGCQ",
+   "title": "RTX 3070 16GB Upgrade - Palit Gaming Pro OC",
+   "source": "VIK-on",
+   "group": "VRAM upgrade pioneer",
+   "stars": 5,
+   "why": "Full 3070 16GB procedure; pairs with the skill path.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 5,
+   "vid": "wh5EeJKUYjk",
+   "title": "RTX 3070 16GB WORK - Tests",
+   "source": "VIK-on",
+   "group": "VRAM upgrade pioneer",
+   "stars": 4,
+   "why": "The original 3070 16GB proof and testing.",
+   "release": "2026-12-10",
+   "also": "3070 VRAM Mod skill"
+  },
+  {
+   "order": 6,
+   "vid": "SIpIOyv023E",
+   "title": "Upgrade RX470 4GB to RX580 8GB + AMD Memory Test",
+   "source": "VIK-on",
+   "group": "VRAM upgrade pioneer",
+   "stars": 4,
+   "why": "Capacity mod on AMD, plus memory testing.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 7,
+   "vid": "fK2cK15BQNU",
+   "title": "Forced RTX 3060 to 12GB in a Laptop",
+   "source": "VIK-on",
+   "group": "VRAM upgrade pioneer",
+   "stars": 3,
+   "why": "VRAM upgrade on a soldered laptop GPU.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 8,
+   "vid": "o6-uwKkUFKk",
+   "title": "RTX 3070 Ti Memory Channel Work",
+   "source": "VIK-on",
+   "group": "VRAM upgrade pioneer",
+   "stars": 3,
+   "why": "3070 Ti memory diagnosis.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 9,
+   "vid": "iULiAtmm5fI",
+   "title": "Upgrading the GPU in a Laptop to a Higher Model",
+   "source": "VIK-on",
+   "group": "VRAM upgrade pioneer",
+   "stars": 3,
+   "why": "Swapping to a better mobile GPU.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 10,
+   "vid": "wXPigFsnZMU",
+   "title": "Gigabyte RX 7900 XTX: Forced Rescue on a Short Timeline",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Flagship AMD rescue.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 11,
+   "vid": "-4W_qCBKuBc",
+   "title": "Big RTX 3090 Repair and Memory Test on the 3000",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 4,
+   "why": "Large-format 3090 repair with memory testing.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 12,
+   "vid": "sIee8TVHtdQ",
+   "title": "Gigabyte RTX 3090 Burnout",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Burned 3090.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 13,
+   "vid": "eX7ibjXkeUc",
+   "title": "Repairing the 'Unrepairable' RTX 2080 Ti ASUS Turbo",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Written-off 2080 Ti revived.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 14,
+   "vid": "jsAgiLVXQjE",
+   "title": "They Killed a $5,000 Card - Restoring the Mining Monster",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Expensive card, brutal damage.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 15,
+   "vid": "yTxcLqCMRAg",
+   "title": "RTX 3080 From Chinese Miners - Slightly Non-Functional",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Ex-mining 3080 with character.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 16,
+   "vid": "e1L5x_cP_IM",
+   "title": "Reviving Two RTX 3070s After Immersion",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 4,
+   "why": "Two 3070s brought back; directly relevant boards.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 17,
+   "vid": "4haGGP5wlOM",
+   "title": "A Second Life for the GTX 1080: GPU From Mining P104-100",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 4,
+   "why": "Transplanting a mining GPU onto a gaming board.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 18,
+   "vid": "0P2AIOy5cpI",
+   "title": "ASUS DUAL GTX 1060 Repair: Thermal Camera Finds the Bad Memory Bank",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Thermal-camera memory hunting.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 19,
+   "vid": "mWVrcvhDfbk",
+   "title": "Reviewing 10 MSI Gaming 1060 6GB Cards",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Ten-card triage.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 20,
+   "vid": "Bt7igBXtAQY",
+   "title": "Repairing 4 Gigabyte GTX 1070 Mini",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Batch 1070 repairs.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 21,
+   "vid": "KAoRkB7RnKw",
+   "title": "Repairing 8 RX 470 Cards After Mining - Is It Worth It?",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Ex-miner batch economics.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 22,
+   "vid": "rwXyTL2PO3s",
+   "title": "Reballing Is Easy! Repairing an Unrecognizable MSI RX",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 4,
+   "why": "Reball confidence piece.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 23,
+   "vid": "crWIHNCxgOo",
+   "title": "Gigabyte GTX 1070 Mini ITX Repair From Scrap",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Junk-to-working 1070.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 24,
+   "vid": "EcI82hM0wvc",
+   "title": "MSI RX 580 Gaming X 8GB or the 'Logic' Behind GPU Repairs",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "His repair philosophy in one video.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 25,
+   "vid": "syJIAWYfUAY",
+   "title": "Diagnosing a Faulty Memory Controller in the GPU - Asus Strix",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Controller-level diagnosis; unsuccessful but instructive.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 26,
+   "vid": "9XFuMNUVpxg",
+   "title": "About Reballs, Reflows and Some RTX Repair",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "His take on reball vs reflow.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 27,
+   "vid": "ucfWlHR2HwY",
+   "title": "How Did These Video Cards Die? Beware Cards From Ozon",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Marketplace card warnings.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 28,
+   "vid": "4eHBSPNCtGo",
+   "title": "Why I Don't Buy HBM Cards - Radeon VII and Vega",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "HBM failure economics.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 29,
+   "vid": "JbzgejPp4q8",
+   "title": "RTX 3070 Max-Q Is Not a Sentence - Flashing and Fixing Asus TUF A17",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Mobile 3070 flash and repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 30,
+   "vid": "Zijxs0MKs6I",
+   "title": "Will an RTX 2060 Mobile Work on a Desktop Board?",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Mobile-to-desktop GPU experiment.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 31,
+   "vid": "J8UA3piBXDc",
+   "title": "RTX 2060 12GB From Russia With Love",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 2,
+   "why": "The oddball 2060 12GB.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 32,
+   "vid": "I9EIaA8KkPg",
+   "title": "Building a Mutant GPU From Scrap + Testing 'Nonexistent' Cards",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 3,
+   "why": "Franken-card build.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 33,
+   "vid": "16Rr5d99DNA",
+   "title": "RTX 3070 vs RTX 3060 Ti and a Little About Unity",
+   "source": "VIK-on",
+   "group": "Graphics card repairs",
+   "stars": 2,
+   "why": "Benchmark talk.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 34,
+   "vid": "ivVMaXaf3f8",
+   "title": "GPU Repair Guide: Part 1",
+   "source": "VIK-on",
+   "group": "Guides, experiments and workshop talk",
+   "stars": 4,
+   "why": "Start of his repair-guide series.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 35,
+   "vid": "pVjPfBr99X8",
+   "title": "GPU Repair Guide: Part 2 (Instructions)",
+   "source": "VIK-on",
+   "group": "Guides, experiments and workshop talk",
+   "stars": 4,
+   "why": "The procedure half.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 36,
+   "vid": "LEE2w96c_pw",
+   "title": "How to Test a Used Graphics Card Before Buying",
+   "source": "VIK-on",
+   "group": "Guides, experiments and workshop talk",
+   "stars": 4,
+   "why": "Used-card checklist; run before any mod donor purchase.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 37,
+   "vid": "VgJrsvX80uM",
+   "title": "About Donor Graphics Cards",
+   "source": "VIK-on",
+   "group": "Guides, experiments and workshop talk",
+   "stars": 3,
+   "why": "Picking donor cards and parts.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 38,
+   "vid": "GrIF8_cOi_I",
+   "title": "Experiment: Trying to Burn a GPU's VRM + About Phases",
+   "source": "VIK-on",
+   "group": "Guides, experiments and workshop talk",
+   "stars": 3,
+   "why": "VRM abuse testing.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 39,
+   "vid": "9tuGyqPFsKI",
+   "title": "Are Quadro Cards Better Than Gaming Cards?",
+   "source": "VIK-on",
+   "group": "Guides, experiments and workshop talk",
+   "stars": 3,
+   "why": "Two pro cards repaired for comparison.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 40,
+   "vid": "CIijyslT5QU",
+   "title": "Moving GPU Cooling to a CPU - Top-Tier DIY",
+   "source": "VIK-on",
+   "group": "Guides, experiments and workshop talk",
+   "stars": 2,
+   "why": "Cooling hack.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 41,
+   "vid": "i9xyMTomM70",
+   "title": "SO-DIMM DDR3 RAM Overclocking",
+   "source": "VIK-on",
+   "group": "Guides, experiments and workshop talk",
+   "stars": 2,
+   "why": "RAM overclocking side quest.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 42,
+   "vid": "1-Nr3R82yao",
+   "title": "Bought an RTX 3060 Ti? Get Your Wallet Ready",
+   "source": "VIK-on",
+   "group": "Guides, experiments and workshop talk",
+   "stars": 2,
+   "why": "3060 Ti ownership costs.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 43,
+   "vid": "ExwE8bJsWEE",
+   "title": "Liquid Metal, Good or Harm? Dell G7 Repair After LM Spill",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 4,
+   "why": "Liquid-metal spill repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 44,
+   "vid": "9_MVTKGu8Bs",
+   "title": "Experiment: Which Drink Damages a Laptop Most?",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 3,
+   "why": "Beverage destruction testing.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 45,
+   "vid": "n9TthQOQ_uo",
+   "title": "Reviving a Drowned MacBook Pro A1502 After Another Service",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 3,
+   "why": "Post-service liquid rescue.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 46,
+   "vid": "B6Tg17ocQGY",
+   "title": "Why Choosing Analog Parts Matters - Lenovo G510 After Another Service",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 3,
+   "why": "Wrong-part fallout.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 47,
+   "vid": "PKOqLqlf0JU",
+   "title": "Razer Blade 14 2017 Black Screen - Fixing a Typical Fault",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 3,
+   "why": "Known-issue fix.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 48,
+   "vid": "QudkkZkdfJA",
+   "title": "Asus ROG G751 Drank Coffee - Cleaning and Repair",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 3,
+   "why": "Coffee spill.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 49,
+   "vid": "skjrxNN7cP0",
+   "title": "Laptop After the Service Center - Reviving an Asus",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 3,
+   "why": "Fixing the fixers' work.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 50,
+   "vid": "Phjfh-D7QWU",
+   "title": "MSI GP62M Won't Turn On",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 2,
+   "why": "Simple-case troubleshooting.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 51,
+   "vid": "Ff2S8BmoP2Q",
+   "title": "Can Headphones Kill a Laptop? Asus GL552VX",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 2,
+   "why": "Odd failure mode.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 52,
+   "vid": "3mTuFIYDgnE",
+   "title": "Dell N5110 Repair - A Curious Hub Case",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 2,
+   "why": "Hub fault.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 53,
+   "vid": "J1cq3lDAsoY",
+   "title": "MSI GE60 Repair - Finding the Short",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 2,
+   "why": "Short hunting.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 54,
+   "vid": "d9xniLb29mU",
+   "title": "How to Find a Short Circuit on a Motherboard - Samsung np355v4a",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 3,
+   "why": "Old-school short finding.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 55,
+   "vid": "bxz9NDhw9Fg",
+   "title": "Liquid Damage Repair and Lenovo Motherboard",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 3,
+   "why": "Lenovo liquid damage.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 56,
+   "vid": "J0aSy2iFoYI",
+   "title": "Dell Inspiron 15 7000 Suddenly Won't Turn On",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 2,
+   "why": "Sudden-death Dell.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 57,
+   "vid": "EXz-Jt7QDRw",
+   "title": "A Story About a Razer and an 'Expert' Technician",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 2,
+   "why": "Bad-tech story.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 58,
+   "vid": "lz-awjCWirY",
+   "title": "Repairing Sony Vaio VPCSA and SVS13",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 2,
+   "why": "Double Vaio repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 59,
+   "vid": "ELizW3xPpto",
+   "title": "Laptop Restoration From Avito for 2000 Rubles",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 2,
+   "why": "Bargain-bin rescue.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 60,
+   "vid": "B_JvKrhNrSQ",
+   "title": "MSI GS63VR Artifacting",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 2,
+   "why": "Laptop GPU artifacts.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 61,
+   "vid": "da3DYrCi3zA",
+   "title": "ASUS TUF Gaming FX705G Repair and Razer Blade 15",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 2,
+   "why": "Two gaming laptops.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 62,
+   "vid": "JoE5Lefymok",
+   "title": "Laptop CPU Upgrade - Installing a Chinese QL3X ES",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 2,
+   "why": "ES CPU swap.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 63,
+   "vid": "Gg9B_wurm6c",
+   "title": "How Modern CPUs Die, on the 7700HQ",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 2,
+   "why": "CPU failure talk.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 64,
+   "vid": "p4PWcy0_SBk",
+   "title": "Home 'Service Center' #2 - Equipment Tour",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 2,
+   "why": "Workshop tour.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 65,
+   "vid": "z8ef87kPmCs",
+   "title": "'Service Center' on 3 Square Meters",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 2,
+   "why": "Tiny-workshop life.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 66,
+   "vid": "aWWANQ65_6U",
+   "title": "How I Ended Up in Repair",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 2,
+   "why": "Origin story.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 67,
+   "vid": "OBU0wMUQeQw",
+   "title": "About Avito Scammers, or How to Buy a Dead Laptop",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 2,
+   "why": "Marketplace scam warning.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 68,
+   "vid": "ydgqR5btKrw",
+   "title": "Used Thinkpad",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 2,
+   "why": "Thinkpad purchase.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 69,
+   "vid": "8b5k4eNJiBw",
+   "title": "Transforming a Tablet Into an All-in-One PC",
+   "source": "VIK-on",
+   "group": "Laptop repairs and rescues",
+   "stars": 2,
+   "why": "Tablet conversion build.",
+   "release": "2026-12-10"
+  }
+ ]
+}

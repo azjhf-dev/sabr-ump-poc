@@ -1,0 +1,705 @@
+{
+ "note": "Sorin's laptop board-repair school: patient no-schematic diagnosis, charging-circuit and BIOS fault fixing, soldering lessons from nail to BGA, and honest budget tool reviews. 1.6K videos in total; this is a rated selection of his best lessons and repairs, including the all-time most watched.",
+ "items": [
+  {
+   "order": 1,
+   "vid": "kOGGCGAb2d4",
+   "title": "Most Common Fault on a Dead Laptop",
+   "source": "Electronics Repair School",
+   "group": "Classic lessons (all-time most watched)",
+   "stars": 5,
+   "why": "His most-watched video; the first fault to check on any dead board.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 2,
+   "vid": "GCLflqmne6k",
+   "title": "How to Diagnose a Laptop Motherboard - Repair Lesson",
+   "source": "Electronics Repair School",
+   "group": "Classic lessons (all-time most watched)",
+   "stars": 5,
+   "why": "The 80-minute masterclass in board diagnosis.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 3,
+   "vid": "OkadkPyGjY4",
+   "title": "How to Reprogram a BIOS the Easy Way",
+   "source": "Electronics Repair School",
+   "group": "Classic lessons (all-time most watched)",
+   "stars": 4,
+   "why": "BIOS chip rewrite on an HP.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 4,
+   "vid": "oNAzCkkU-Bc",
+   "title": "Motherboard Repair Tips & Tricks - Toshiba C850 Not Charging",
+   "source": "Electronics Repair School",
+   "group": "Classic lessons (all-time most watched)",
+   "stars": 4,
+   "why": "One simple test that finds the fault.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 5,
+   "vid": "yLffdWhBfFU",
+   "title": "How Can We Diagnose and Fix a Dead Laptop",
+   "source": "Electronics Repair School",
+   "group": "Classic lessons (all-time most watched)",
+   "stars": 4,
+   "why": "Dead-laptop workflow end to end.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 6,
+   "vid": "Y3uDwV5y9XM",
+   "title": "Samsung Galaxy Tab A SM-T580 No Power, Not Charging",
+   "source": "Electronics Repair School",
+   "group": "Classic lessons (all-time most watched)",
+   "stars": 3,
+   "why": "Tablet no-power case.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 7,
+   "vid": "2b1Fm4Z577I",
+   "title": "BGA Soldering",
+   "source": "Electronics Repair School",
+   "group": "Soldering, ports and BGA craft",
+   "stars": 5,
+   "why": "His core BGA tutorial; feeds Skill 3.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 8,
+   "vid": "GM8YGpRCuzY",
+   "title": "Soldering Big ICs and Chips - Tutorial",
+   "source": "Electronics Repair School",
+   "group": "Soldering, ports and BGA craft",
+   "stars": 4,
+   "why": "Large-package soldering technique.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 9,
+   "vid": "2BZBBNXjkEI",
+   "title": "Ports Soldering Guide for Beginners and Not Only",
+   "source": "Electronics Repair School",
+   "group": "Soldering, ports and BGA craft",
+   "stars": 4,
+   "why": "Charging-port soldering without carnage.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 10,
+   "vid": "PZw-pxjs2gc",
+   "title": "Nail Soldering Technique - Learn to Solder With a Nail",
+   "source": "Electronics Repair School",
+   "group": "Soldering, ports and BGA craft",
+   "stars": 3,
+   "why": "Soldering fundamentals with a nail; where it all starts.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 11,
+   "vid": "mlWoJDCfhVo",
+   "title": "How to Fix Missing Charging Port Pads or Any Broken Pads",
+   "source": "Electronics Repair School",
+   "group": "Soldering, ports and BGA craft",
+   "stars": 4,
+   "why": "Pad reconstruction, needed after rough desoldering.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 12,
+   "vid": "QNd6bUw8WnM",
+   "title": "How to Replace a USB Port Without Melting It",
+   "source": "Electronics Repair School",
+   "group": "Soldering, ports and BGA craft",
+   "stars": 3,
+   "why": "Connector swap technique.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 13,
+   "vid": "977z78DmipQ",
+   "title": "How to Replace a Charging Port Fast and Safe - Asus ROG GL531",
+   "source": "Electronics Repair School",
+   "group": "Soldering, ports and BGA craft",
+   "stars": 3,
+   "why": "Hot port swap on a real board.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 14,
+   "vid": "ZUGfliO9sK8",
+   "title": "Huawei D15 Charging Port Ripped Pads Repair",
+   "source": "Electronics Repair School",
+   "group": "Soldering, ports and BGA craft",
+   "stars": 3,
+   "why": "Ripped-pad recovery under the microscope.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 15,
+   "vid": "5bQ3RHkGgSc",
+   "title": "Laptop Repair Tutorial 2 - Finding the Main Power Rail With Your Power Supply",
+   "source": "Electronics Repair School",
+   "group": "Diagnosis method",
+   "stars": 5,
+   "why": "The power-supply diagnosis method he teaches everywhere.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 16,
+   "vid": "bD2_ggQibyg",
+   "title": "Steps to Diagnose a Laptop Power Issue With No Schematic",
+   "source": "Electronics Repair School",
+   "group": "Diagnosis method",
+   "stars": 4,
+   "why": "No-schematic workflow; the GPU board situation too.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 17,
+   "vid": "cAwVsNFhI0o",
+   "title": "Using the Power Supply in Board Diagnosis Is a Two-Edged Sword",
+   "source": "Electronics Repair School",
+   "group": "Diagnosis method",
+   "stars": 4,
+   "why": "What current draw tells you, and how it misleads.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 18,
+   "vid": "W1WJkJQ8D2Q",
+   "title": "Shorted Charging Port vs Shorted Motherboard",
+   "source": "Electronics Repair School",
+   "group": "Diagnosis method",
+   "stars": 3,
+   "why": "The power supply speaks; learn to listen.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 19,
+   "vid": "sDQV6mIp6Nk",
+   "title": "Asus UX303L Dead - Methodical Troubleshooting and Diagnostics",
+   "source": "Electronics Repair School",
+   "group": "Diagnosis method",
+   "stars": 4,
+   "why": "His methodical style in one repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 20,
+   "vid": "bLIL1f9kP48",
+   "title": "The Dissection of a Fault - Laptop Repair",
+   "source": "Electronics Repair School",
+   "group": "Diagnosis method",
+   "stars": 3,
+   "why": "One fault taken apart slowly.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 21,
+   "vid": "DcfrUCKPmmw",
+   "title": "Avoid These Diagnosis Mistakes - Lenovo Legion 5",
+   "source": "Electronics Repair School",
+   "group": "Diagnosis method",
+   "stars": 3,
+   "why": "Rushing errors, catalogued.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 22,
+   "vid": "H7GcNLyL9Zo",
+   "title": "I See This Mistake So Often - Laptop Coming On With No Picture",
+   "source": "Electronics Repair School",
+   "group": "Diagnosis method",
+   "stars": 3,
+   "why": "The most common no-picture misdiagnosis.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 23,
+   "vid": "p9fN6rhzIAQ",
+   "title": "You Have a Thermal Camera but Still Getting Burned?",
+   "source": "Electronics Repair School",
+   "group": "Diagnosis method",
+   "stars": 3,
+   "why": "Thermal-camera traps.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 24,
+   "vid": "-SYwETLpN6Q",
+   "title": "Lenovo Ideapad 3 Not Charging - How to Diagnose a Basic Fault",
+   "source": "Electronics Repair School",
+   "group": "Diagnosis method",
+   "stars": 3,
+   "why": "Basic-fault discipline.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 25,
+   "vid": "Pb-EiM0JQUc",
+   "title": "Fixing Laptops With a Schematic, Well...",
+   "source": "Electronics Repair School",
+   "group": "Diagnosis method",
+   "stars": 3,
+   "why": "When the schematic helps and when it doesn't.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 26,
+   "vid": "-TzUjd7HW64",
+   "title": "Don't Go Down This Rabbit Hole - Partial Faulty Chipsets",
+   "source": "Electronics Repair School",
+   "group": "Diagnosis method",
+   "stars": 3,
+   "why": "Partial chipset failures.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 27,
+   "vid": "wVmPTSZ0zsA",
+   "title": "Acer Nitro 5 Not Charging - Shorted Main Power Rail, the Most Common Fault",
+   "source": "Electronics Repair School",
+   "group": "Charging and power faults",
+   "stars": 4,
+   "why": "The classic main-rail short.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 28,
+   "vid": "UOco7Ydy5XM",
+   "title": "ASUS Vivobook 15 Dead - How to Deal With Complex Charging Ports",
+   "source": "Electronics Repair School",
+   "group": "Charging and power faults",
+   "stars": 3,
+   "why": "Modern multi-pin port work.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 29,
+   "vid": "8HBuQODPvxI",
+   "title": "Lenovo Legion Pro 7i Dead - What to Check and How",
+   "source": "Electronics Repair School",
+   "group": "Charging and power faults",
+   "stars": 3,
+   "why": "High-end Legion power fault.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 30,
+   "vid": "QFHQYHS2U5I",
+   "title": "Acer Predator Helios 16 Not Charging - Check This MOSFET First",
+   "source": "Electronics Repair School",
+   "group": "Charging and power faults",
+   "stars": 3,
+   "why": "A design weakness worth knowing.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 31,
+   "vid": "Zq2aMUAOQDo",
+   "title": "Medion Erazer Deputy P60 Not Charging - Welded MOSFETs",
+   "source": "Electronics Repair School",
+   "group": "Charging and power faults",
+   "stars": 3,
+   "why": "Welded MOSFET extraction.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 32,
+   "vid": "xPflC01drmE",
+   "title": "Acer Helios 18 No Power - Pay Attention to Your 5V",
+   "source": "Electronics Repair School",
+   "group": "Charging and power faults",
+   "stars": 3,
+   "why": "The 5V rail as a first check.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 33,
+   "vid": "ATiOwvGCWHA",
+   "title": "Acer Nitro 5 Not Charging - Have This Diagnose Tip in Mind",
+   "source": "Electronics Repair School",
+   "group": "Charging and power faults",
+   "stars": 3,
+   "why": "One tip that saves an hour.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 34,
+   "vid": "mobrrANPA2o",
+   "title": "Acer Nitro 16 Not Charging - A Tricky Fault",
+   "source": "Electronics Repair School",
+   "group": "Charging and power faults",
+   "stars": 3,
+   "why": "Tricky Nitro power fault.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 35,
+   "vid": "nIb-eKFNRnc",
+   "title": "Dell XPS 15 9520 Dead - Few Steps to Diagnose",
+   "source": "Electronics Repair School",
+   "group": "Charging and power faults",
+   "stars": 3,
+   "why": "XPS diagnosis steps.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 36,
+   "vid": "1k3nZ6BYAiU",
+   "title": "Asus Vivobook K3502Z Not Charging - Bypassing the Input/PD Circuit",
+   "source": "Electronics Repair School",
+   "group": "Charging and power faults",
+   "stars": 3,
+   "why": "USB-C PD bypass.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 37,
+   "vid": "tPNUgxghk2I",
+   "title": "HP 17 Not Charging - Replacing Channel N With Channel P MOSFETs",
+   "source": "Electronics Repair School",
+   "group": "Charging and power faults",
+   "stars": 3,
+   "why": "MOSFET substitution that works.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 38,
+   "vid": "dKgYq4Ly9eY",
+   "title": "A Shorted MOSFET Story - Common Fault on This Model",
+   "source": "Electronics Repair School",
+   "group": "Charging and power faults",
+   "stars": 3,
+   "why": "Model-specific weakness.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 39,
+   "vid": "AqvCJGM60mE",
+   "title": "Shorted Brand New MOSFET? I Got Punished",
+   "source": "Electronics Repair School",
+   "group": "Charging and power faults",
+   "stars": 3,
+   "why": "New parts can be bad too.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 40,
+   "vid": "yi0BDDNkPxw",
+   "title": "Dell XPS 9310 Dead - Customer Found Two Shorted Caps but...",
+   "source": "Electronics Repair School",
+   "group": "Charging and power faults",
+   "stars": 3,
+   "why": "Beyond the obvious short.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 41,
+   "vid": "LQlVbBY6PKY",
+   "title": "Asus Vivobook 15 & Lenovo Yoga Slim - Same Shorted Rail, Different Faults",
+   "source": "Electronics Repair School",
+   "group": "Charging and power faults",
+   "stars": 3,
+   "why": "Same symptom, different causes, twice.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 42,
+   "vid": "tIJ5lxty6y8",
+   "title": "Lenovo 15 G2 No Power - Burned Board Layers, Carbonized MOSFET",
+   "source": "Electronics Repair School",
+   "group": "Charging and power faults",
+   "stars": 3,
+   "why": "Bypassing burned layers.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 43,
+   "vid": "3dnUAp4vTBM",
+   "title": "Lenovo IdeaPad 3 Not Coming On - How a Bad BIOS Symptom Looks",
+   "source": "Electronics Repair School",
+   "group": "BIOS and firmware",
+   "stars": 4,
+   "why": "Reading BIOS-fault symptoms.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 44,
+   "vid": "QILBKwTKn8Y",
+   "title": "Lenovo IdeaPad 5 No Picture - How a BIOS Issue Looks and How to Fix It",
+   "source": "Electronics Repair School",
+   "group": "BIOS and firmware",
+   "stars": 4,
+   "why": "BIOS fault pattern two.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 45,
+   "vid": "tBa4sZy7CMQ",
+   "title": "Lenovo V15 G4 No Picture - How to Flash the BIOS",
+   "source": "Electronics Repair School",
+   "group": "BIOS and firmware",
+   "stars": 3,
+   "why": "Practical flash procedure.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 46,
+   "vid": "7Xx_vYkiYAI",
+   "title": "Lenovo V15 Charging but Not Coming On - Looks Like BIOS but Isn't",
+   "source": "Electronics Repair School",
+   "group": "BIOS and firmware",
+   "stars": 3,
+   "why": "The BIOS-looking non-BIOS fault.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 47,
+   "vid": "U7ViKBC_HuQ",
+   "title": "Lenovo V15 G3 No Picture - Can It Be a BIOS Issue?",
+   "source": "Electronics Repair School",
+   "group": "BIOS and firmware",
+   "stars": 3,
+   "why": "BIOS file work.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 48,
+   "vid": "5puEVXjUkgw",
+   "title": "Lenovo V15 G4 BIOS Password Removal",
+   "source": "Electronics Repair School",
+   "group": "BIOS and firmware",
+   "stars": 3,
+   "why": "Saving locked laptops.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 49,
+   "vid": "qvzk8T7jQRs",
+   "title": "2 x ROG Ally Z1 Extreme - How a BIOS Issue Looks",
+   "source": "Electronics Repair School",
+   "group": "BIOS and firmware",
+   "stars": 3,
+   "why": "BIOS faults on handhelds.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 50,
+   "vid": "GxcFVf34Hj8",
+   "title": "HP Pavilion Stuck on BIOS Update Loop",
+   "source": "Electronics Repair School",
+   "group": "BIOS and firmware",
+   "stars": 3,
+   "why": "BIOS update loop recovery.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 51,
+   "vid": "HlxWwneDFB4",
+   "title": "Acer Nitro 5 GPU Stuck at 210MHz - Check This",
+   "source": "Electronics Repair School",
+   "group": "No picture: display and GPU faults",
+   "stars": 4,
+   "why": "GPU clock-stuck fault; post-mod testing relevant.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 52,
+   "vid": "r5N2X_SVTFI",
+   "title": "Now This Is What I Call a Proper GPU Chip Repair",
+   "source": "Electronics Repair School",
+   "group": "No picture: display and GPU faults",
+   "stars": 4,
+   "why": "GPU chip-level repair done properly.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 53,
+   "vid": "L5hVZCzM2HU",
+   "title": "eMachines E430 Laptop GPU Chip Repair - Down Memory Lane",
+   "source": "Electronics Repair School",
+   "group": "No picture: display and GPU faults",
+   "stars": 3,
+   "why": "Old-school GPU chip work.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 54,
+   "vid": "V6rAUg2KOrA",
+   "title": "Dell Alienware m15 r7 - Shorted CPU DrMOS but CPU Still Good",
+   "source": "Electronics Repair School",
+   "group": "No picture: display and GPU faults",
+   "stars": 3,
+   "why": "DrMOS short with a surviving CPU.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 55,
+   "vid": "S6HivAutYzg",
+   "title": "HP ENVY X360 No Picture - How to Check a Circuit",
+   "source": "Electronics Repair School",
+   "group": "No picture: display and GPU faults",
+   "stars": 3,
+   "why": "No-picture circuit tracing.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 56,
+   "vid": "HtDbfZszxpk",
+   "title": "How to Fix a Laptop Coming On With No Picture - Lenovo V15 G4",
+   "source": "Electronics Repair School",
+   "group": "No picture: display and GPU faults",
+   "stars": 3,
+   "why": "The steps, in order.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 57,
+   "vid": "0PmQF5CUU3k",
+   "title": "Lenovo Legion 5 No Picture - Forcing Vcore on RT3664",
+   "source": "Electronics Repair School",
+   "group": "No picture: display and GPU faults",
+   "stars": 4,
+   "why": "Forcing a rail to prove a fault.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 58,
+   "vid": "kg6HM2S-Me0",
+   "title": "Lenovo IdeaPad 3 No Picture - How to Disable the Onboard RAM",
+   "source": "Electronics Repair School",
+   "group": "No picture: display and GPU faults",
+   "stars": 3,
+   "why": "Onboard-RAM workaround.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 59,
+   "vid": "j3RWueMWNq0",
+   "title": "Dell XPS 13 9350 No Backlight - Screen Diagnose and Repair",
+   "source": "Electronics Repair School",
+   "group": "No picture: display and GPU faults",
+   "stars": 3,
+   "why": "Backlight circuit repair.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 60,
+   "vid": "XzFNVZK3VLo",
+   "title": "ROG Zephyrus G15 No Backlight After Screen Replacement - Screen Fuse",
+   "source": "Electronics Repair School",
+   "group": "No picture: display and GPU faults",
+   "stars": 3,
+   "why": "The blown screen fuse classic.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 61,
+   "vid": "5SObC-dqouk",
+   "title": "HP Elitebook x360 One Short Capslock Blink - No Picture",
+   "source": "Electronics Repair School",
+   "group": "No picture: display and GPU faults",
+   "stars": 3,
+   "why": "Reading blink codes.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 62,
+   "vid": "el8kAirvAQ8",
+   "title": "Thermal Paste Benchmark - 22 Tested",
+   "source": "Electronics Repair School",
+   "group": "Tools and gear reviews",
+   "stars": 4,
+   "why": "22 pastes on a heat plate.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 63,
+   "vid": "vkfd8J_yZcc",
+   "title": "Thermal Master P3 PCB Thermal Camera Review",
+   "source": "Electronics Repair School",
+   "group": "Tools and gear reviews",
+   "stars": 3,
+   "why": "PCB thermal camera option.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 64,
+   "vid": "jnb9afG2dOc",
+   "title": "TEMU Tools Review - UTi260 Thermal Camera and More",
+   "source": "Electronics Repair School",
+   "group": "Tools and gear reviews",
+   "stars": 3,
+   "why": "Budget thermal camera.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 65,
+   "vid": "NLM6SrB5Vkg",
+   "title": "TEMU Tools Review - Microscope, Hot Plate, Desk Light",
+   "source": "Electronics Repair School",
+   "group": "Tools and gear reviews",
+   "stars": 3,
+   "why": "Budget bench gear.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 66,
+   "vid": "7LO0TA_Ui54",
+   "title": "TEMU Tools Review - Microscope, Tesla Coil, Screwdriver",
+   "source": "Electronics Repair School",
+   "group": "Tools and gear reviews",
+   "stars": 3,
+   "why": "More budget gear.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 67,
+   "vid": "0Kwxf2TtWoE",
+   "title": "MECHANIC MOS-8K vs Risingcam RT5109 Microscope Cameras",
+   "source": "Electronics Repair School",
+   "group": "Tools and gear reviews",
+   "stars": 3,
+   "why": "Microscope camera shootout.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 68,
+   "vid": "VIr-s1aK8nc",
+   "title": "TEMU Tools - 138C Solder Paste, Spot Welder, Power Meter",
+   "source": "Electronics Repair School",
+   "group": "Tools and gear reviews",
+   "stars": 3,
+   "why": "Low-melt paste and more.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 69,
+   "vid": "00-_qO0685c",
+   "title": "TEMU Cool Gadgets - Soldering Station and Electronic Kits",
+   "source": "Electronics Repair School",
+   "group": "Tools and gear reviews",
+   "stars": 3,
+   "why": "Budget soldering station.",
+   "release": "2026-12-10"
+  },
+  {
+   "order": 70,
+   "vid": "zIH-ZNOFf5Y",
+   "title": "Tools From TEMU - Thermal Camera, DC-DC, Board Drill",
+   "source": "Electronics Repair School",
+   "group": "Tools and gear reviews",
+   "stars": 3,
+   "why": "Board-drill and boost-buck tools.",
+   "release": "2026-12-10"
+  }
+ ]
+}

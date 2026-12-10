@@ -5,6 +5,10 @@ const QUEUES = {
   'Craig Dennis': { remote: 'https://raw.githubusercontent.com/azjhf-dev/sabr-ump-poc/main/docs/craig-queue.json', local: 'craig-queue.json', order: 'release' },
   '3070 8GB to 16GB VRAM Mod': { remote: 'https://raw.githubusercontent.com/azjhf-dev/sabr-ump-poc/main/docs/skills-3070-vram-queue.json', local: 'skills-3070-vram-queue.json', order: 'order', skills: true },
   'GPU Solutions': { remote: 'https://raw.githubusercontent.com/azjhf-dev/sabr-ump-poc/main/docs/gpu-solutions-queue.json', local: 'gpu-solutions-queue.json', order: 'order' },
+  'NorthridgeFix': { remote: 'https://raw.githubusercontent.com/azjhf-dev/sabr-ump-poc/main/docs/northridgefix-queue.json', local: 'northridgefix-queue.json', order: 'order' },
+  'Tech Cemetery': { remote: 'https://raw.githubusercontent.com/azjhf-dev/sabr-ump-poc/main/docs/tech-cemetery-queue.json', local: 'tech-cemetery-queue.json', order: 'order' },
+  'Electronics Repair School': { remote: 'https://raw.githubusercontent.com/azjhf-dev/sabr-ump-poc/main/docs/electronics-repair-school-queue.json', local: 'electronics-repair-school-queue.json', order: 'order' },
+  'VIK-on': { remote: 'https://raw.githubusercontent.com/azjhf-dev/sabr-ump-poc/main/docs/vikon-queue.json', local: 'vikon-queue.json', order: 'order' },
 };
 
 function todaySG() { return new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Singapore' }); }
