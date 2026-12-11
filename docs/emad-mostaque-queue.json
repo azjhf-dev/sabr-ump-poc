@@ -1,0 +1,135 @@
+{
+ "note": "Emad Mostaque's podcast appearances, newest first, rated. His thesis across 2026: capitalism breaks inside ~1000 days as AI undercuts wages, and the fix is citizen-owned AI (his ii/Intelligent Internet project), not UBI. New appearances are added here as they come out. Start with the Impact Theory Oct 1 2026 episode or the Peter McCormack one; the 2023 Impact Theory classic is the origin story.",
+ "items": [
+  {
+   "order": 1,
+   "vid": "AQj6sNDlLF8",
+   "title": "\"Should Normal People Be Scared of AI?\" Emad Mostaque Warns: YES",
+   "source": "The Beyond Tomorrow Podcast with Julian Issa",
+   "stars": 4,
+   "why": "Newest (Dec 10): the full current thesis for a general audience, 2h12m.",
+   "group": "Late 2026: the current thesis",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 2,
+   "vid": "SnpN6n_W3d0",
+   "title": "Have We Already Reached AGI? - Emad Mostaque",
+   "source": "The Beyond Tomorrow Podcast with Julian Issa",
+   "stars": 2,
+   "why": "Short companion cut (Dec 9); skim after the main episode.",
+   "group": "Late 2026: the current thesis",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 3,
+   "vid": "WsdcF7EEvhM",
+   "title": "Forget UBI. You'll Get Paid Just for Being Human",
+   "source": "Tom Bilyeu (Impact Theory)",
+   "stars": 5,
+   "why": "Impact Theory, Oct 1 2026: why UBI fails and what replaces it. 767K views, 1h45m.",
+   "group": "Late 2026: the current thesis",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 4,
+   "vid": "L2sWTZLyHiQ",
+   "title": "AI Just Hit a Tipping Point",
+   "source": "Raoul Pal The Journey Man",
+   "stars": 4,
+   "why": "Oct 8: macro-investor framing of the same thesis; good counterweight. 58 min.",
+   "group": "Late 2026: the current thesis",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 5,
+   "vid": "7GpUcvwXKhM",
+   "title": "AI Labs Are Playing Russian Roulette With Humanity",
+   "source": "Risk Takers",
+   "stars": 3,
+   "why": "Sep 13: safety-lab critique; narrower audience, solid content. 58 min.",
+   "group": "Late 2026: the current thesis",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 6,
+   "vid": "oOIJ8m2rSC4",
+   "title": "AI CEO: Your Economic Life Expectancy Ends In 2 Years",
+   "source": "The Peter McCormack Show",
+   "stars": 5,
+   "why": "Aug 28: the tightest telling of the economic argument, 812K views, 1h45m.",
+   "group": "Mid 2026: the circuit breaker argument",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 7,
+   "vid": "-K2-nmznM-w",
+   "title": "Emad Mostaque: You Have 800 Days Before AI Takes Over",
+   "source": "New Era Finance Podcast",
+   "stars": 3,
+   "why": "Aug 18: finance-podcast retelling; covers the same ground faster. 54 min.",
+   "group": "Mid 2026: the circuit breaker argument",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 8,
+   "vid": "pSUyLfirP8Y",
+   "title": "Urgent Update - AI Sputnik Moment: Kimi K3 Released w/ Emad Mostaque",
+   "source": "Peter H. Diamandis (Moonshots)",
+   "stars": 4,
+   "why": "Jul 19: open-models-as-Sputnik-moment; the ii project in context. 2h8m.",
+   "group": "Mid 2026: the circuit breaker argument",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 9,
+   "vid": "uEr8PN3v3Z0",
+   "title": "You Have Less Than 1000 Days Left Before AI Will Take Your Job",
+   "source": "The Beyond Tomorrow Podcast with Julian Issa",
+   "stars": 4,
+   "why": "Jul 9: first Beyond Tomorrow sit-down; sets up the Dec episodes. 1h29m.",
+   "group": "Mid 2026: the circuit breaker argument",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 10,
+   "vid": "oopwD8yoYqQ",
+   "title": "AGI Will Never Be Yours | Open Commons Ep. 3",
+   "source": "Open Commons",
+   "stars": 3,
+   "why": "May 19: ownership and commons arguments; for the governance-minded. 56 min.",
+   "group": "Mid 2026: the circuit breaker argument",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 11,
+   "vid": "ziLmtuLm-LU",
+   "title": "In the Next 1,000 Days, AI Will Break the Global Economy",
+   "source": "Tom Bilyeu (Impact Theory)",
+   "stars": 4,
+   "why": "Sep 2025: the 1000-days framing's first big outing. 1h48m.",
+   "group": "2024-2025: the 1000-days thesis forms",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 12,
+   "vid": "qWDi9I2Tmmk",
+   "title": "50% Of Jobs Will Be Displaced - Terrifying Future of AI",
+   "source": "Tom Bilyeu (Impact Theory)",
+   "stars": 4,
+   "why": "Oct 2024: early version of the displacement math. 3h6m marathon.",
+   "group": "2024-2025: the 1000-days thesis forms",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 13,
+   "vid": "Se91Pn3xxSs",
+   "title": "You Have 3 Years Left BEFORE Everything Gets Rewritten",
+   "source": "Tom Bilyeu (Impact Theory)",
+   "stars": 5,
+   "why": "Jul 2023: the 3.7M-view classic that made the thesis famous. 2h46m.",
+   "group": "2023: the classic",
+   "release": "2026-12-11"
+  }
+ ]
+}

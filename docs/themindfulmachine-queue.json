@@ -1,0 +1,85 @@
+{
+ "note": "Edward Ashdown's AI-futurism essays: short, sharp arguments about what AI does to work, money and reality itself. 8 videos since Sep 2026, roughly weekly; new uploads are added here as they come out. Watched in upload order, the argument compounds.",
+ "items": [
+  {
+   "order": 1,
+   "vid": "jdliu7t8v6I",
+   "title": "Everything Made Before 2022 Is About to Be Priceless",
+   "source": "The Mindful Machine",
+   "stars": 5,
+   "why": "The thesis-starter: pre-AI human work as the new artisanal luxury. 6 min, Sep 17.",
+   "group": "AI-futurism essays",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 2,
+   "vid": "BV7_85kLmbA",
+   "title": "Why You'll Choose the Surveillance State",
+   "source": "The Mindful Machine",
+   "stars": 4,
+   "why": "Convenience as the consent mechanism; the strongest of the early essays. 20 min, Oct 9.",
+   "group": "AI-futurism essays",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 3,
+   "vid": "j-0ndAgNSgI",
+   "title": "Why We Were Wrong about AI Slop (It's Getting Crazy)",
+   "source": "The Mindful Machine",
+   "stars": 4,
+   "why": "Slop isn't a bug, it's the medium; pairs well with the Craig Dennis shorts on the same theme. 18 min, Oct 20.",
+   "group": "AI-futurism essays",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 4,
+   "vid": "FK6Ew8K8mpE",
+   "title": "AI Won't Enslave Us, We'll Beg For It",
+   "source": "The Mindful Machine",
+   "stars": 4,
+   "why": "The voluntary-dependence argument in 8 minutes.",
+   "group": "AI-futurism essays",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 5,
+   "vid": "7a5xp-gk1Qc",
+   "title": "5 Glitches in Capitalism That Are About to Become the Rule",
+   "source": "The Mindful Machine",
+   "stars": 4,
+   "why": "Economic edge cases going mainstream; overlaps Emad Mostaque's capitalism thesis. 14 min, Nov 12.",
+   "group": "AI-futurism essays",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 6,
+   "vid": "hr5_lzUQCDY",
+   "title": "2045: A Day in the Life of an AI G**ner",
+   "source": "The Mindful Machine",
+   "stars": 3,
+   "why": "Speculative fiction episode; the weakest structurally but the most memorable. 12 min, Nov 20.",
+   "group": "AI-futurism essays",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 7,
+   "vid": "kwJtEb3ViJs",
+   "title": "AI Won't Kill Us... It Will EAT Reality",
+   "source": "The Mindful Machine",
+   "stars": 4,
+   "why": "Reality-collapse framing: not extinction, replacement. 12 min, Dec 2.",
+   "group": "AI-futurism essays",
+   "release": "2026-12-11"
+  },
+  {
+   "order": 8,
+   "vid": "VEHL43a0fmY",
+   "title": "While You Were Distracted By the AI Race...",
+   "source": "The Mindful Machine",
+   "stars": 4,
+   "why": "Latest: what the frontier-model race hides from view. 15 min, Dec 7.",
+   "group": "AI-futurism essays",
+   "release": "2026-12-11"
+  }
+ ]
+}

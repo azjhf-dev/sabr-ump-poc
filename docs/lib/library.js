@@ -10,6 +10,8 @@ const QUEUES = {
   'Tech Cemetery': { remote: 'https://raw.githubusercontent.com/azjhf-dev/sabr-ump-poc/main/docs/tech-cemetery-queue.json', local: 'tech-cemetery-queue.json', order: 'order' },
   'Electronics Repair School': { remote: 'https://raw.githubusercontent.com/azjhf-dev/sabr-ump-poc/main/docs/electronics-repair-school-queue.json', local: 'electronics-repair-school-queue.json', order: 'order' },
   'VIK-on': { remote: 'https://raw.githubusercontent.com/azjhf-dev/sabr-ump-poc/main/docs/vikon-queue.json', local: 'vikon-queue.json', order: 'order' },
+  'The Mindful Machine': { remote: 'https://raw.githubusercontent.com/azjhf-dev/sabr-ump-poc/main/docs/themindfulmachine-queue.json', local: 'themindfulmachine-queue.json', order: 'order' },
+  'Emad Mostaque': { remote: 'https://raw.githubusercontent.com/azjhf-dev/sabr-ump-poc/main/docs/emad-mostaque-queue.json', local: 'emad-mostaque-queue.json', order: 'order' },
 };
 
 function todaySG() { return new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Singapore' }); }
